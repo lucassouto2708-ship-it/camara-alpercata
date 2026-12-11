@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('tema') ?? 'light'; document.documentElement.style.setProperty('--escala', localStorage.getItem('escala') ?? 1); document.documentElement.classList.toggle('contraste', localStorage.getItem('contraste') === '1'); } catch {}</script>
+  <title>Perguntas frequentes | Câmara Municipal de Alpercata</title>
+  <meta name="description" content="Dúvidas comuns sobre a Câmara, os vereadores e a transparência.">
+  <!-- Em construção: tirar esta linha quando o site for ao ar -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.png">
+  <link rel="preload" href="fontes/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="module" src="js/comum.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="faixa escuro">
+    <div class="miolo">
+      <span id="hoje"></span>
+      <div class="controles">
+        <a href="acessibilidade.html" class="simbolo" aria-label="Acessibilidade"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="1.5"/><path d="M4.500 8.500 10 10v4l-2 6.500M19.500 8.500 14 10v4l2 6.500M10 10h4"/></svg><span>Acessibilidade</span></a>
+        <button type="button" class="contraste-botao" aria-pressed="false" aria-label="Alto contraste"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button>
+        <button type="button" data-letra="-0.1" aria-label="Diminuir letra">A−</button>
+        <button type="button" data-letra="0.1" aria-label="Aumentar letra">A+</button>
+        <button type="button" class="tema">
+          <span class="para-escuro"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg><span class="visually-hidden">Ativar modo escuro</span></span>
+          <span class="para-claro"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span class="visually-hidden">Ativar modo claro</span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <header class="topo">
+    <div class="miolo">
+      <a class="marca" href="index.html"><img src="imagens/brasao/brasao.webp" alt="" width="392" height="407"><span>Câmara Municipal de <b>Alpercata</b></span></a>
+      <div class="acessos">
+        <a href="transparencia.html" data-portal><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7.500"/><path d="m21 21-5-5M13 8c-.5-1-1.500-1.500-2.500-1.500-3.500 0-3.500 4 0 4s3.500 4 0 4c-1 0-2-.5-2.500-1.500"/></svg><span>Portal da<br>Transparência</span></a>
+        <a href="sic.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.01"/></svg><span>Acesso à<br>Informação</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="barra escuro">
+    <div class="miolo">
+      <nav aria-label="Principal">
+        <button type="button" class="botao-menu" popovertarget="menu" aria-controls="menu"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        <ul id="menu" class="menu" popover="auto">
+          <li><a href="index.html">Início</a></li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-0" popovertarget="sub-0">A Câmara<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-0">
+              <li><a href="estrutura.html">Estrutura organizacional</a></li>
+              <li><a href="comissoes.html">Comissões</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/legislacoes?remissao=2&amp;ver_todos=1">Regimento Interno</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-1" popovertarget="sub-1">Vereadores<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-1">
+              <li><a href="vereadores.html">Conheça os vereadores</a></li>
+              <li><a href="atividade-dos-vereadores.html">Proposições e presença</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-2" popovertarget="sub-2">Atividade Legislativa<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-2">
+              <li><a href="leis.html">Leis municipais</a></li>
+              <li><a href="proposicoes.html">Proposições</a></li>
+              <li><a href="sessoes.html">Sessões e pautas</a></li>
+              <li><a href="atas.html">Atas</a></li>
+              <li><a href="votacoes.html">Votações</a></li>
+              <li><a href="legislativo.html">Ver tudo</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-3" popovertarget="sub-3">Transparência<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-3">
+              <li><a href="transparencia.html">Portal da Transparência</a></li>
+              <li><a href="transparencia.html">O que é publicado</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/diario-oficial">Diário Oficial</a></li>
+              <li><a href="dados-abertos.html">Dados abertos</a></li>
+              <li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-4" popovertarget="sub-4">Comunicação<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-4">
+              <li><a href="noticias.html">Notícias</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/galeria/videos">Vídeos</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/agendas">Agenda</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba atual" aria-expanded="false" aria-controls="sub-5" popovertarget="sub-5">Atendimento<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-5">
+              <li><a href="contato.html">Contato e horário</a></li>
+              <li><a href="sic.html">Acesso à Informação (e-SIC)</a></li>
+              <li><a href="ouvidoria.html">Ouvidoria</a></li>
+              <li><a href="carta-de-servicos.html">Carta de Serviços</a></li>
+              <li><a href="perguntas.html" aria-current="page">Perguntas frequentes</a></li>
+              <li><a href="privacidade.html">Privacidade e LGPD</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <a class="lupa" href="busca.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Pesquisar</a>
+    </div>
+  </div>
+  <main id="conteudo">
+    <div class="cab-pagina escuro">
+      <div class="miolo">
+        <nav aria-label="Você está em"><ol class="caminho"><li><a href="index.html">Início</a></li><li aria-current="page">Perguntas frequentes</li></ol></nav>
+        <h1>Perguntas frequentes</h1>
+        <p>Dúvidas comuns sobre a Câmara, os vereadores e a transparência.</p>
+      </div>
+    </div>
+    <div class="miolo corpo">
+      <section class="bloco"><h2>Atendimento ao Cidadão</h2><ul class="perguntas"><li><details><summary>Como o cidadão pode participar das atividades da Câmara Municipal?</summary><p>A participação pode ocorrer por meio do acompanhamento das sessões, audiências públicas, consultas, utilização da Ouvidoria e de outros mecanismos disponibilizados pelo Poder Legislativo, conforme a legislação e os procedimentos adotados pelo órgão.</p></details></li><li><details><summary>Como acompanhar uma solicitação encaminhada à Câmara Municipal?</summary><p>O acompanhamento pode ser realizado pelos canais oficiais disponibilizados pelo órgão, utilizando o número de protocolo ou outra forma de identificação fornecida no momento do atendimento, quando aplicável.</p></details></li><li><details><summary>Como solicitar acesso a informações públicas da Câmara Municipal?</summary><p>O pedido de acesso à informação pode ser apresentado por meio do Serviço de Informação ao Cidadão, de sistema eletrônico ou de outro canal oficial disponibilizado pelo órgão, conforme a Lei de Acesso à Informação.</p></details></li><li><details><summary>Como apresentar uma solicitação, sugestão, reclamação, elogio ou denúncia?</summary><p>O cidadão pode utilizar a Ouvidoria ou os demais canais oficiais de atendimento disponibilizados pela Câmara Municipal, conforme a natureza da manifestação e os procedimentos adotados pelo órgão.</p></details></li><li><details><summary>Como entrar em contato com um vereador?</summary><p>As informações de contato dos vereadores podem ser consultadas nos canais oficiais disponibilizados pela Câmara Municipal, conforme os dados publicados pelo órgão.</p></details></li><li><details><summary>Como entrar em contato com a Câmara Municipal?</summary><p>Os canais de atendimento, endereços, telefones, horários e demais formas de contato podem ser consultados nos meios oficiais disponibilizados pela Câmara Municipal.</p></details></li></ul></section>
+      <section class="bloco"><h2>Atividades da Câmara Municipal</h2><ul class="perguntas"><li><details><summary>Como consultar leis e outras normas municipais?</summary><p>As leis e demais normas municipais podem ser consultadas nos canais oficiais disponibilizados pelo município ou pelo Poder Legislativo, conforme a forma de organização e publicação adotada pelo órgão responsável.</p></details></li><li><details><summary>Como a Câmara Municipal fiscaliza o Poder Executivo?</summary><p>A fiscalização pode ocorrer por meio da análise de contas, pedidos de informação, requerimentos, comissões, acompanhamento da execução orçamentária e utilização de outros instrumentos previstos na legislação.</p></details></li><li><details><summary>O que é a Mesa Diretora?</summary><p>A Mesa Diretora é o órgão responsável pela direção dos trabalhos legislativos e administrativos da Câmara Municipal, conforme sua composição, mandato e atribuições definidos nas normas aplicáveis.</p></details></li><li><details><summary>O que é quórum de votação?</summary><p>Quórum é o número mínimo de vereadores necessário para a abertura de uma reunião, realização de uma deliberação ou aprovação de determinada matéria, conforme o tipo de proposição e as regras aplicáveis.</p></details></li><li><details><summary>Como funciona a votação das proposições?</summary><p>As proposições são votadas de acordo com as regras de tramitação, discussão, quórum e votação previstas na legislação aplicável, na Lei Orgânica Municipal e no Regimento Interno da Câmara Municipal.</p></details></li><li><details><summary>Como funciona a tramitação de uma proposição?</summary><p>A tramitação de uma proposição pode envolver protocolo, leitura, distribuição às comissões, emissão de pareceres, discussão, votação e outras etapas previstas na legislação e nas normas internas da Câmara Municipal.</p></details></li><li><details><summary>Qual é a diferença entre projeto de lei, requerimento e indicação?</summary><p>O projeto de lei busca criar, alterar ou revogar uma norma. O requerimento é utilizado para solicitar informações, providências ou manifestações, conforme as regras internas. A indicação geralmente apresenta uma sugestão ao Poder Executivo ou a outro órgão competente.</p></details></li><li><details><summary>O que é um parecer legislativo?</summary><p>O parecer é uma manifestação elaborada durante a análise de uma matéria legislativa. Ele pode abordar aspectos jurídicos, técnicos, financeiros, orçamentários ou relacionados ao mérito da proposição, conforme a competência da comissão ou do responsável por sua elaboração.</p></details></li><li><details><summary>O que são as comissões da Câmara Municipal?</summary><p>As comissões são órgãos formados por vereadores para analisar matérias, realizar estudos, acompanhar temas específicos e emitir pareceres, conforme as competências estabelecidas pelo Regimento Interno e pela legislação aplicável.</p></details></li><li><details><summary>O que é a Ordem do Dia?</summary><p>A Ordem do Dia é a parte da sessão destinada à apreciação das matérias incluídas na pauta, observadas as regras estabelecidas pelo Regimento Interno e pelas demais normas aplicáveis.</p></details></li><li><details><summary>Como saber quais matérias serão discutidas ou votadas?</summary><p>As matérias previstas para discussão ou votação podem ser divulgadas por meio da pauta, da Ordem do Dia ou de outros documentos disponibilizados nos canais oficiais da Câmara Municipal.</p></details></li><li><details><summary>Como acompanhar os projetos de lei e outras proposições?</summary><p>As informações sobre projetos de lei e demais proposições podem ser consultadas nos canais oficiais disponibilizados pela Câmara Municipal, conforme a estrutura de divulgação e os procedimentos adotados pelo órgão.</p></details></li><li><details><summary>O que é um projeto de lei?</summary><p>Projeto de lei é uma proposição destinada à criação, alteração ou revogação de normas. Sua tramitação observa as etapas, competências e regras estabelecidas pela legislação aplicável e pelas normas internas da Câmara Municipal.</p></details></li><li><details><summary>A população pode acompanhar as sessões da Câmara Municipal?</summary><p>As sessões legislativas são públicas, observadas as regras de acesso, segurança, capacidade do local e demais procedimentos adotados pela Câmara Municipal. Quando houver transmissão, ela poderá ser acompanhada pelos canais oficiais disponibilizados pelo órgão.</p></details></li><li><details><summary>Quando são realizadas as sessões da Câmara Municipal?</summary><p>As sessões são realizadas de acordo com o calendário, os horários e as regras definidos pela Câmara Municipal. As informações podem ser consultadas nos canais oficiais disponibilizados pelo órgão.</p></details></li><li><details><summary>O que é uma sessão plenária?</summary><p>A sessão plenária é uma reunião dos vereadores destinada à realização das atividades legislativas, como apresentação, discussão e votação de proposições, pronunciamentos e demais atos previstos nas normas internas da Câmara Municipal.</p></details></li><li><details><summary>Qual é a função de um vereador?</summary><p>O vereador representa a população no Poder Legislativo Municipal, participa da elaboração e análise de proposições, fiscaliza os atos da administração pública e exerce outras atribuições previstas na legislação e nas normas internas da Câmara Municipal.</p></details></li><li><details><summary>Qual é a função da Câmara Municipal?</summary><p>A Câmara Municipal exerce as funções legislativa, fiscalizadora, administrativa e de representação da sociedade, conforme as competências estabelecidas pela Constituição Federal, pela Lei Orgânica Municipal, pelo Regimento Interno e pelas demais normas aplicáveis.</p></details></li></ul></section>
+      <section class="bloco"><h2>Transparência Pública</h2><ul class="perguntas"><li><details><summary>Além do Governo Federal, todos os Estados e Municípios são obrigados a desenvolver o Portal da Transparência?</summary><p>Conforme definido pela LC 131, todos os entes possuem obrigação em liberar ao pleno conhecimento e acompanhamento da sociedade, em tempo real, informações sobre a execução orçamentária e financeira, em meios eletrônicos de acesso público. Essas informações precisam estar disponíveis na rede mundial de computadores, não necessariamente em um Portal da Transparência, contudo, considerando as boas práticas, é desejável concentrar as informações em um só local.</p></details></li><li><details><summary>Quem pode acessar os dados do Portal da Transparência?</summary><p>Todo cidadão pode consultar os dados do Portal da Transparência. O acesso às informações é livre, independe de senhas ou autorizações, bastando que o interessado possua conexão com a internet.</p></details></li><li><details><summary>Qual a diferença entre valor empenhado, valor liquidado e valor pago?</summary><p>Valor empenhado é o valor que a entidade reservou para efetuar um pagamento planejado. O empenho ocorre, por exemplo, após a assinatura de um contrato para prestação de serviço. Neste caso, quando o serviço for executado, o valor é liquidado e, quando o prestador do serviço de fato receber o valor, ele é considerado valor pago.</p></details></li><li><details><summary>Quais os instrumentos normativos disciplinam a transparência no Brasil e no Município?</summary><p>Lei Federal nº 12.527/11 - &quot;Regula o acesso a informações previsto no inciso XXXIII do art. 5º , no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal; altera a Lei nº 8.112, de 11 de dezembro de 1990; revoga a Lei nº 11.111, de 5 de maio de 2005, e dispositivos da Lei nº 8.159, de 8 de janeiro de 1991; e dá outras providências&quot;.
+Decreto Municipal nº 125/2017 - Regulamenta a Lei nº. 12.527, de 18 de novembro de 2011, que dispõe sobre o acesso a informações previsto no inciso XXXIII do caput do art. 5o , no inciso II do § 3o do art. 37 e no § 2o do art. 216 da Constituição.</p></details></li><li><details><summary>Quais órgãos são obrigados a divulgar informações no portal da transparência?</summary><p>Os órgãos e entidades da Administração Direta e Indireta (Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista).</p></details></li><li><details><summary>Quais as penalidades para Estados e Municípios que não cumprirem a Lei Complementar nº 131/2009?</summary><p>Conforme disposto na LC 131, o ente que não disponibilizar as informações no prazo estabelecido fica impedido de receber transferências voluntárias.</p></details></li><li><details><summary>O que é o Portal da Transparência?</summary><p>O Portal da Transparência é uma iniciativa para divulgar dados e informações da Gestão Governamental, possibilitando que a Sociedade participe, acompanhem e fiscalizem a aplicação dos recursos públicos. O objetivo é dar maior transparência aos atos administrativos e contribuir para o aumento do Controle Social e da Transparência, da gestão democrática na Administração Pública e do Combate à Corrupção.</p></details></li><li><details><summary>O que é considerado &quot;tempo real&quot;, para fins da LC 131?</summary><p>Conforme definido pelo Decreto nº 7.185/2010, a liberação em tempo real se refere à disponibilização das informações, em meio eletrônico que possibilite amplo acesso público, até o primeiro dia útil subsequente à data do registro contábil no respectivo sistema, sem prejuízo do desempenho e da preservação das rotinas de segurança operacional necessários ao seu pleno funcionamento.</p></details></li><li><details><summary>O que é a LC 131?</summary><p>A Lei Complementar 131, de 27 de maio de 2009, alterou a redação da Lei de Responsabilidade Fiscal no que se refere à transparência da gestão fiscal, inovando ao determinar a disponibilização, em tempo real, de informações pormenorizadas sobre a execução orçamentária e financeira da União, dos Estados, do Distrito Federal e dos Municípios.</p></details></li></ul></section>
+
+    </div>
+  </main>
+  <svg class="morros-rodape" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="m1" d="M0 62C150 20 300 14 470 46S760 96 930 52s330-44 510 2V120H0Z"/>
+    <path class="m2" d="M0 96c180-30 330-34 520-12s330 14 500-12 280-18 420 6V120H0Z"/>
+  </svg>
+  <footer class="rodape escuro">
+    <div class="miolo">
+      <div class="id">
+        <img src="imagens/brasao/brasao.webp" alt="" width="392" height="407" loading="lazy">
+        <p><b>Câmara Municipal de Alpercata</b><br>Rua Cristiano Flores, 90, Centro<br>CEP 35138-000, Alpercata, MG<br>CNPJ 01.600.331/0001-25<br>(33) 3402-0100<br>Segunda a sexta, 8h às 11h e 13h às 17h</p>
+      </div>
+      <div><h2>Transparência</h2><ul><li><a href="transparencia.html" data-portal>Portal da Transparência</a></li><li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li><li><a href="dados-abertos.html">Dados abertos</a></li><li><a href="privacidade.html">Privacidade e LGPD</a></li></ul></div>
+      <div><h2>Cidadão</h2><ul><li><a href="sic.html">Acesso à Informação</a></li><li><a href="ouvidoria.html">Ouvidoria</a></li><li><a href="carta-de-servicos.html">Carta de Serviços</a></li><li><a href="mapa-do-site.html">Mapa do site</a></li></ul></div>
+      <div><h2>Redes sociais</h2><ul><li><a href="https://www.facebook.com/camaradealpercata">Facebook</a></li><li><a href="https://www.instagram.com/camaradealpercata/">Instagram</a></li><li><a href="https://www.youtube.com/channel/UCv_xw40Io1p6D7uEZSzVf6A">YouTube</a></li></ul></div>
+      <p class="fim">Versão de demonstração. O site oficial é <a class="oficial" href="https://camaraalpercata.mg.gov.br">camaraalpercata.mg.gov.br</a>. <a class="area" href="painel/index.html">Área da secretaria</a></p>
+    </div>
+  </footer>
+</body>
+</html>

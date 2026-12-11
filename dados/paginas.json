@@ -1,0 +1,128 @@
+[
+ {
+  "titulo": "Transparência",
+  "arquivo": "transparencia.html",
+  "descricao": "Onde encontrar as contas, os documentos e os atos da Câmara.",
+  "termos": "portal transparência gastos contas salário salários remuneração diária diárias licitação licitações contrato contratos receita despesa despesas empenho servidor servidores obra convênio concurso balanço"
+ },
+ {
+  "titulo": "Atividade Legislativa",
+  "arquivo": "legislativo.html",
+  "descricao": "Leis, projetos, sessões, votos e presença.",
+  "termos": "legislativo"
+ },
+ {
+  "titulo": "Leis municipais",
+  "arquivo": "leis.html",
+  "descricao": "Leis do município, com o texto completo.",
+  "termos": "lei legislação norma decreto resolução"
+ },
+ {
+  "titulo": "Proposições",
+  "arquivo": "proposicoes.html",
+  "descricao": "Projetos, indicações e requerimentos, com autor e situação.",
+  "termos": "projeto lei indicação requerimento moção tramitação"
+ },
+ {
+  "titulo": "Sessões e pautas",
+  "arquivo": "sessoes.html",
+  "descricao": "Pauta e presença de cada sessão do Plenário.",
+  "termos": "sessão reunião pauta plenário presença ordem do dia"
+ },
+ {
+  "titulo": "Atas",
+  "arquivo": "atas.html",
+  "descricao": "O registro oficial do que aconteceu em cada sessão.",
+  "termos": "ata sessão reunião registro"
+ },
+ {
+  "titulo": "Votações",
+  "arquivo": "votacoes.html",
+  "descricao": "O resultado de cada votação no Plenário.",
+  "termos": "voto votação nominal resultado"
+ },
+ {
+  "titulo": "Atividade dos vereadores",
+  "arquivo": "atividade-dos-vereadores.html",
+  "descricao": "Proposições e presença de cada vereador.",
+  "termos": "produção desempenho presença vereador"
+ },
+ {
+  "titulo": "Estrutura organizacional",
+  "arquivo": "estrutura.html",
+  "descricao": "Como a Câmara é formada, quem responde por cada parte e o que cada uma faz.",
+  "termos": "organograma competências atribuições mesa diretora setores"
+ },
+ {
+  "titulo": "Comissões",
+  "arquivo": "comissoes.html",
+  "descricao": "Grupos de vereadores que analisam os projetos antes da votação.",
+  "termos": "comissão justiça finanças obras saúde educação"
+ },
+ {
+  "titulo": "Contato e horário",
+  "arquivo": "contato.html",
+  "descricao": "Endereço, telefone, e-mail e horário de atendimento da Câmara.",
+  "termos": "endereço telefone email horário funcionamento onde fica"
+ },
+ {
+  "titulo": "Vereadores",
+  "arquivo": "vereadores.html",
+  "descricao": "Os 9 vereadores do mandato de 2025 a 2028.",
+  "termos": "vereador parlamentar partido bancada"
+ },
+ {
+  "titulo": "Acesso à Informação (e-SIC)",
+  "arquivo": "sic.html",
+  "descricao": "Qualquer pessoa pode pedir informações à Câmara, sem explicar o motivo.",
+  "termos": "lai pedido informação sic transparência passiva recurso prazo"
+ },
+ {
+  "titulo": "Ouvidoria",
+  "arquivo": "ouvidoria.html",
+  "descricao": "O canal para reclamar, sugerir, elogiar, pedir providência ou denunciar.",
+  "termos": "reclamação reclamar denúncia denunciar sugestão sugerir elogio elogiar manifestação"
+ },
+ {
+  "titulo": "Carta de Serviços ao Usuário",
+  "arquivo": "carta-de-servicos.html",
+  "descricao": "O que a Câmara oferece, o que é preciso e quanto tempo leva.",
+  "termos": "serviços como usar prazo atendimento"
+ },
+ {
+  "titulo": "Perguntas frequentes",
+  "arquivo": "perguntas.html",
+  "descricao": "Dúvidas comuns sobre a Câmara, os vereadores e a transparência.",
+  "termos": "faq dúvidas ajuda"
+ },
+ {
+  "titulo": "Notícias",
+  "arquivo": "noticias.html",
+  "descricao": "O que acontece na Câmara de Alpercata.",
+  "termos": "notícia novidades imprensa"
+ },
+ {
+  "titulo": "Privacidade e proteção de dados",
+  "arquivo": "privacidade.html",
+  "descricao": "Como a Câmara cuida dos seus dados pessoais.",
+  "termos": "lgpd encarregado dpo dados pessoais cookies governo digital"
+ },
+ {
+  "titulo": "Dados abertos",
+  "arquivo": "dados-abertos.html",
+  "descricao": "Baixe os dados do site em formato que planilhas e programas leem.",
+  "termos": "json csv planilha api baixar download"
+ },
+ {
+  "titulo": "Acessibilidade",
+  "arquivo": "acessibilidade.html",
+  "descricao": "Recursos para todo mundo conseguir usar o site.",
+  "termos": "libras contraste letra deficiência"
+ },
+ {
+  "titulo": "Mapa do site",
+  "arquivo": "mapa-do-site.html",
+  "descricao": "Todas as páginas em um só lugar.",
+  "termos": "mapa páginas"
+ }
+]

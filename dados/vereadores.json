@@ -1,0 +1,273 @@
+[
+  {
+    "slug": "fiorivaldo-natal-pitol",
+    "nome": "Fiorivaldo Natal Pitol",
+    "nomePopular": "Flor do Era Nova",
+    "partido": "REPUBLICANOS",
+    "cargoMesa": "Presidente",
+    "foto": "imagens/vereadores/padronizadas/fiorivaldo-natal-pitol.webp",
+    "fotoOriginal": "imagens/vereadores/originais/fiorivaldo-natal-pitol.jpg",
+    "fotoLargura": 300,
+    "fotoAltura": 400,
+    "comissoes": [],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "REPUBLICANOS"
+      },
+      {
+        "inicio": "2021-01-01",
+        "fim": "2024-12-31",
+        "partido": "REPUBLICANOS"
+      }
+    ],
+    "biografia": "Motorista particular. Foi eleito em 2020 pelo Republicanos com 200 votos e está no segundo mandato seguido. Preside a Câmara.",
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/5"
+  },
+  {
+    "slug": "adir-cardeira-faria",
+    "nome": "Adir Cardeira Faria",
+    "nomePopular": null,
+    "partido": "PSD",
+    "cargoMesa": "Vice-Presidente",
+    "foto": "imagens/vereadores/padronizadas/adir-cardeira-faria.webp",
+    "fotoOriginal": "imagens/vereadores/originais/adir-cardeira-faria.jpg",
+    "fotoLargura": 300,
+    "fotoAltura": 400,
+    "comissoes": [
+      {
+        "sigla": "CFCPO",
+        "funcao": "Relator"
+      }
+    ],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "PSD"
+      },
+      {
+        "inicio": "2021-01-01",
+        "fim": "2024-12-31",
+        "partido": "PSC"
+      }
+    ],
+    "biografia": "Foi eleito em 2020 pelo PSC com 127 votos e está no segundo mandato seguido. É o vice-presidente da Câmara.",
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/2"
+  },
+  {
+    "slug": "marlucio-goncalves-de-oliveira",
+    "nome": "Marlucio Gonçalves de Oliveira",
+    "nomePopular": null,
+    "partido": "PSD",
+    "cargoMesa": "1º Secretário",
+    "foto": "imagens/vereadores/padronizadas/marlucio-goncalves-de-oliveira.webp",
+    "fotoOriginal": "imagens/vereadores/originais/marlucio-goncalves-de-oliveira.png",
+    "fotoLargura": 418,
+    "fotoAltura": 557,
+    "comissoes": [
+      {
+        "sigla": "CLJR",
+        "funcao": "Membro"
+      }
+    ],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "PSD"
+      }
+    ],
+    "biografia": null,
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/18"
+  },
+  {
+    "slug": "eduardo-contim-bastos",
+    "nome": "Eduardo Contim Bastos",
+    "nomePopular": null,
+    "partido": "REPUBLICANOS",
+    "cargoMesa": null,
+    "foto": "imagens/vereadores/padronizadas/eduardo-contim-bastos.webp",
+    "fotoOriginal": "imagens/vereadores/originais/eduardo-contim-bastos.png",
+    "fotoLargura": 453,
+    "fotoAltura": 604,
+    "comissoes": [
+      {
+        "sigla": "CLJR",
+        "funcao": "Presidente"
+      },
+      {
+        "sigla": "CFCPO",
+        "funcao": "Membro"
+      }
+    ],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "REPUBLICANOS"
+      }
+    ],
+    "biografia": null,
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/16"
+  },
+  {
+    "slug": "helio-matias-dos-reis",
+    "nome": "Helio Matias dos Reis",
+    "nomePopular": null,
+    "partido": "AVANTE",
+    "cargoMesa": null,
+    "foto": "imagens/vereadores/padronizadas/helio-matias-dos-reis.webp",
+    "fotoOriginal": "imagens/vereadores/originais/helio-matias-dos-reis.png",
+    "fotoLargura": 490,
+    "fotoAltura": 653,
+    "comissoes": [
+      {
+        "sigla": "CLJR",
+        "funcao": "Relator"
+      }
+    ],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "AVANTE"
+      }
+    ],
+    "biografia": null,
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/17"
+  },
+  {
+    "slug": "jeferson-correia-de-faria",
+    "nome": "Jeferson Correia de Faria",
+    "nomePopular": "Jefinho de Era Nova",
+    "partido": "UNIÃO",
+    "cargoMesa": null,
+    "foto": "imagens/vereadores/padronizadas/jeferson-correia-de-faria.webp",
+    "fotoOriginal": "imagens/vereadores/originais/jeferson-correia-de-faria.jpg",
+    "fotoLargura": 300,
+    "fotoAltura": 400,
+    "comissoes": [
+      {
+        "sigla": "COESSP",
+        "funcao": "Membro"
+      }
+    ],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "UNIÃO"
+      },
+      {
+        "inicio": "2021-01-01",
+        "fim": "2024-12-31",
+        "partido": "PDT"
+      }
+    ],
+    "biografia": "Natural de Governador Valadares, é técnico em telecomunicação. Foi candidato a vereador pela primeira vez em 2004. Em 2020 foi eleito pelo PDT com 220 votos, o mais votado do município. Está no segundo mandato seguido.",
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/6"
+  },
+  {
+    "slug": "jose-elias-siqueira-montimor",
+    "nome": "Jose Elias Siqueira Montimor",
+    "nomePopular": "Zé Elias",
+    "partido": "MDB",
+    "cargoMesa": null,
+    "foto": "imagens/vereadores/padronizadas/jose-elias-siqueira-montimor.webp",
+    "fotoOriginal": "imagens/vereadores/originais/jose-elias-siqueira-montimor.png",
+    "fotoLargura": 494,
+    "fotoAltura": 658,
+    "comissoes": [
+      {
+        "sigla": "COESSP",
+        "funcao": "Presidente"
+      }
+    ],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "MDB"
+      },
+      {
+        "inicio": "2021-01-01",
+        "fim": "2024-12-31",
+        "partido": "PSC"
+      }
+    ],
+    "biografia": "Natural de Governador Valadares, é autônomo e pequeno produtor rural. Disputou a primeira eleição em 2008. Em 2012 foi o vereador mais votado, com 322 votos. Voltou à Câmara na eleição de 2020, pelo PSC, com 170 votos, e está no segundo mandato seguido.",
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/7"
+  },
+  {
+    "slug": "marcionil-rodrigues-da-silva",
+    "nome": "Marcionil Rodrigues da Silva",
+    "nomePopular": null,
+    "partido": "PSD",
+    "cargoMesa": null,
+    "foto": "imagens/vereadores/padronizadas/marcionil-rodrigues-da-silva.webp",
+    "fotoOriginal": "imagens/vereadores/originais/marcionil-rodrigues-da-silva.png",
+    "fotoLargura": 440,
+    "fotoAltura": 587,
+    "comissoes": [
+      {
+        "sigla": "COESSP",
+        "funcao": "Relator"
+      }
+    ],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "PSD"
+      }
+    ],
+    "biografia": null,
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/20"
+  },
+  {
+    "slug": "marcos-almeida-de-souza",
+    "nome": "Marcos Almeida de Souza",
+    "nomePopular": null,
+    "partido": "UNIÃO",
+    "cargoMesa": null,
+    "foto": "imagens/vereadores/padronizadas/marcos-almeida-de-souza.webp",
+    "fotoOriginal": "imagens/vereadores/originais/marcos-almeida-de-souza.png",
+    "fotoLargura": 352,
+    "fotoAltura": 469,
+    "comissoes": [
+      {
+        "sigla": "CFCPO",
+        "funcao": "Presidente"
+      }
+    ],
+    "mandatos": [
+      {
+        "inicio": "2025-01-01",
+        "fim": "2028-12-31",
+        "partido": "UNIÃO"
+      }
+    ],
+    "biografia": null,
+    "email": null,
+    "telefone": null,
+    "origem": "https://camaraalpercata.mg.gov.br/vereador/19"
+  }
+]

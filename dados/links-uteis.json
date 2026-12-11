@@ -1,0 +1,58 @@
+[
+  {
+    "titulo": "Assembleia Legislativa de Minas Gerais",
+    "url": "http://www.almg.gov.br"
+  },
+  {
+    "titulo": "Câmara",
+    "url": "https://cmalpercata.gwlegis.com.br/"
+  },
+  {
+    "titulo": "Prefeitura",
+    "url": "https://www.alpercat.instartecnologia.com.br/portal/servicos_online/"
+  },
+  {
+    "titulo": "Porta da Transparencia",
+    "url": null
+  },
+  {
+    "titulo": "Câmara dos Deputados",
+    "url": "http://www2.camara.gov.br"
+  },
+  {
+    "titulo": "Defensoria Pública do Estado de Minas Gerais - DPEMG",
+    "url": "https://defensoria.mg.def.br/"
+  },
+  {
+    "titulo": "Governo de Minas Gerais",
+    "url": "https://www.mg.gov.br/"
+  },
+  {
+    "titulo": "Ministério Público do Estado de Minas Gerais - MPMG",
+    "url": "https://www.mpmg.mp.br/portal/"
+  },
+  {
+    "titulo": "Presidência da República",
+    "url": "http://www.planalto.gov.br"
+  },
+  {
+    "titulo": "Senado Federal",
+    "url": "http://www.senado.gov.br/sf"
+  },
+  {
+    "titulo": "Supremo Tribunal Federal - STF",
+    "url": "https://portal.stf.jus.br/"
+  },
+  {
+    "titulo": "Tribunal de Contas da União - TCU",
+    "url": "https://portal.tcu.gov.br/"
+  },
+  {
+    "titulo": "Tribunal de Contas do Estado de Minas Gerais - TCE-MG",
+    "url": "https://www.tce.mg.gov.br/"
+  },
+  {
+    "titulo": "Tribunal de Justiça do Estado de Minas Gerais - TJMG",
+    "url": "https://www.tjmg.jus.br/portal-tjmg/"
+  }
+]

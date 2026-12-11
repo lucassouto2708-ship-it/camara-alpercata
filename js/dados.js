@@ -1,0 +1,70 @@
+// Única porta de entrada dos dados do site. O banco (demonstração ou Supabase) está em banco.js.
+import { banco } from './banco.js';
+const ler = nome => fetch(import.meta.url.startsWith('file:') ? `dados/${nome}.json` : new URL(`../dados/${nome}.json`, import.meta.url)).then(r => {
+  if (!r.ok) throw new Error(`Falha ao ler ${nome}: ${r.status}`);
+  return r.json();
+});
+
+const NOMES = /\b(alpercata|natal|finados|minas gerais|governador valadares|mg)\b/g;
+// Ementas vêm em CAIXA ALTA e entre aspas do sistema antigo; aqui viram texto corrido
+export function arrumar(t) {
+  t = t.trim().replace(/^[“"]([^“”"]*)[”"]?\.?$/, '$1');
+  const letras = t.replace(/[^\p{L}]/gu, '');
+  if (letras.replace(/[^\p{Lu}]/gu, '').length > letras.length * 0.6)
+    t = t.toLowerCase().replace(NOMES, m => m === 'mg' ? 'MG' : m.replace(/\b\w/g, c => c.toUpperCase()));
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
+const nomeProprio = t => t.toLowerCase().replace(/(^|\s)(\p{L})/gu, (m, e, c) => e + c.toUpperCase())
+  .replace(/\s(D[aeo]s?|E)(?=\s)/g, m => m.toLowerCase());
+
+const dataDaSessao = t => t.match(/(\d\d)\/(\d\d)\/(\d{4})/)?.slice(1).reverse().join('-') ?? null;
+// Conteúdo de partida, já arrumado. No Supabase ele entra por supabase/semente.sql
+export const BASE = {
+  noticias: async () => (await ler('noticias')).map(n => ({ ...n, titulo: arrumar(n.titulo.replace(/\p{Extended_Pictographic}/gu, '').replace(' | ', ': ')), resumo: n.resumo.replace(/([.!?])(?=\p{Lu}\p{Ll})/gu, '$1 ') })),
+  leis: async () => (await ler('legislacoes.amostra')).map(l => ({ ...l, ementa: arrumar(l.ementa) })),
+  proposicoes: async () => (await ler('proposicoes.amostra')).filter(p => !p.teste).map(p => ({ ...p, ementa: arrumar(p.ementa), autores: nomeProprio(p.autores), fase: p.resultado || p.fase })),
+  sessoes: () => ler('sessoes'),
+  atas: () => ler('atas'),
+  votacoes: async () => (await ler('votacoes')).map(v => ({ ...v, documento: v.documento.replace(' Nº ', ' nº '), autoria: nomeProprio(v.autoria), data: dataDaSessao(v.sessao) })),
+};
+const doBanco = async c => (await banco.listar(c, BASE[c] ?? (async () => []))).filter(l => l.publicado)
+  .map(l => ({ ...l.dados, id: l.id })).sort((a, b) => (b.data ?? '').localeCompare(a.data ?? ''));
+
+export const vereadores = () => ler('vereadores');
+export const comissoes = () => ler('comissoes');
+export const perguntas = () => ler('faq');
+export const votacoes = () => doBanco('votacoes');
+export const leis = () => doBanco('leis');
+export const proposicoes = () => doBanco('proposicoes');
+export const noticias = async () => (await doBanco('noticias')).map(n => ({ ...n, miniatura: n.miniatura || 'imagens/brasao/brasao.webp', origem: n.origem || `noticia.html?n=${encodeURIComponent(n.id)}` }));
+export const ajustes = async () => (await doBanco('ajustes'))[0] ?? {};
+
+const sessoes = () => doBanco('sessoes');
+const REGISTROS = {
+  leis, votacoes,
+  proposicoes: async () => (await proposicoes()).map(p => ({ ...p, pdf: p.pdf || p.origem })),
+  atas: () => doBanco('atas'),
+  async sessoes() {
+    const n = Object.fromEntries((await vereadores()).map(v => [v.slug, v.nome]));
+    return (await sessoes()).map(s => ({ ...s, lista: Object.entries(s.presenca).filter(([, p]) => p !== 'Presente').map(([k]) => n[k]).join(', ') || 'Ninguém' }));
+  },
+  async 'atividade-dos-vereadores'() {
+    const [vs, at, ss] = await Promise.all([vereadores(), ler('atividade'), sessoes()]);
+    return vs.map(v => {
+      const presencas = ss.filter(s => s.presenca[v.slug] === 'Presente').length;
+      return { nome: v.nome, partido: v.partido, total: at[v.slug].total, presencas, faltas: ss.length - presencas, comissoes: v.comissoes.map(c => `${c.sigla} (${c.funcao.toLowerCase()})`).join(', ') || 'Nenhuma' };
+    });
+  },
+};
+export const conjunto = async id => (await ler('conjuntos'))[id];
+export const registros = async id => ({ itens: REGISTROS[id] ? await REGISTROS[id]() : [] });
+export const paginas = () => ler('paginas');
+
+// "Licitações", "licitacao" e "LICITAÇÃO" viram a mesma raiz
+export const raizes = t => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().split(/[^a-z0-9.]+/).map(p => p.replace(/^\.+|\.+$/g, '')).filter(Boolean)
+  .map(p => p.length < 4 ? p : p.replace(/(oes|aes)$/, 'ao').replace(/ais$/, 'al').replace(/eis$/, 'el').replace(/ns$/, 'm').replace(/([rz])es$/, '$1').replace(/s$/, ''));
+
+const trocas = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+export const esc = t => String(t ?? '').replace(/[&<>"']/g, c => trocas[c]);
+export const url = u => /^(https:|dados\/|[a-z0-9-]+\.html)/.test(u) ? esc(u) : '#';
+export const data = iso => iso.split('-').reverse().join('/');

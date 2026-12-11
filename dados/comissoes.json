@@ -1,0 +1,65 @@
+[
+  {
+    "sigla": "CLJR",
+    "nome": "Comissão de Legislação, Justiça e Redação Final",
+    "tipo": "Permanente",
+    "inicio": "2025-01-01",
+    "fim": "2026-12-31",
+    "membros": [
+      {
+        "vereador": "eduardo-contim-bastos",
+        "funcao": "Presidente"
+      },
+      {
+        "vereador": "helio-matias-dos-reis",
+        "funcao": "Relator"
+      },
+      {
+        "vereador": "marlucio-goncalves-de-oliveira",
+        "funcao": "Membro"
+      }
+    ]
+  },
+  {
+    "sigla": "CFCPO",
+    "nome": "Comissão de Finanças, Contas, Patrimônio e Orçamento",
+    "tipo": "Permanente",
+    "inicio": "2025-01-01",
+    "fim": "2026-12-31",
+    "membros": [
+      {
+        "vereador": "marcos-almeida-de-souza",
+        "funcao": "Presidente"
+      },
+      {
+        "vereador": "adir-cardeira-faria",
+        "funcao": "Relator"
+      },
+      {
+        "vereador": "eduardo-contim-bastos",
+        "funcao": "Membro"
+      }
+    ]
+  },
+  {
+    "sigla": "COESSP",
+    "nome": "Comissão de Obras, Educação, Saúde e Serviços Públicos",
+    "tipo": "Permanente",
+    "inicio": "2025-01-01",
+    "fim": "2026-12-31",
+    "membros": [
+      {
+        "vereador": "jose-elias-siqueira-montimor",
+        "funcao": "Presidente"
+      },
+      {
+        "vereador": "marcionil-rodrigues-da-silva",
+        "funcao": "Relator"
+      },
+      {
+        "vereador": "jeferson-correia-de-faria",
+        "funcao": "Membro"
+      }
+    ]
+  }
+]

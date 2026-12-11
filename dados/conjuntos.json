@@ -1,0 +1,254 @@
+{
+ "leis": {
+  "titulo": "Leis municipais",
+  "colunas": [
+   {
+    "k": "tipo",
+    "r": "Tipo",
+    "t": "texto"
+   },
+   {
+    "k": "numero",
+    "r": "Número",
+    "t": "texto"
+   },
+   {
+    "k": "data",
+    "r": "Data",
+    "t": "data"
+   },
+   {
+    "k": "ementa",
+    "r": "Ementa",
+    "t": "texto"
+   },
+   {
+    "k": "pdf",
+    "r": "Texto",
+    "t": "pdf"
+   }
+  ],
+  "filtros": [
+   "ano",
+   "tipo"
+  ]
+ },
+ "proposicoes": {
+  "titulo": "Proposições",
+  "colunas": [
+   {
+    "k": "tipo",
+    "r": "Tipo",
+    "t": "texto"
+   },
+   {
+    "k": "numero",
+    "r": "Número",
+    "t": "texto"
+   },
+   {
+    "k": "data",
+    "r": "Data",
+    "t": "data"
+   },
+   {
+    "k": "ementa",
+    "r": "Ementa",
+    "t": "texto"
+   },
+   {
+    "k": "autores",
+    "r": "Autor",
+    "t": "texto"
+   },
+   {
+    "k": "fase",
+    "r": "Situação",
+    "t": "texto"
+   },
+   {
+    "k": "pdf",
+    "r": "Documento",
+    "t": "pdf"
+   }
+  ],
+  "filtros": [
+   "ano",
+   "tipo",
+   "fase"
+  ]
+ },
+ "sessoes": {
+  "titulo": "Sessões e pautas",
+  "colunas": [
+   {
+    "k": "titulo",
+    "r": "Sessão",
+    "t": "texto"
+   },
+   {
+    "k": "tipo",
+    "r": "Tipo",
+    "t": "texto"
+   },
+   {
+    "k": "data",
+    "r": "Data",
+    "t": "data"
+   },
+   {
+    "k": "inicio",
+    "r": "Início",
+    "t": "texto"
+   },
+   {
+    "k": "presentes",
+    "r": "Presentes",
+    "t": "numero"
+   },
+   {
+    "k": "ausentes",
+    "r": "Ausentes",
+    "t": "numero"
+   },
+   {
+    "k": "lista",
+    "r": "Quem faltou",
+    "t": "texto"
+   },
+   {
+    "k": "pauta",
+    "r": "Pauta",
+    "t": "pdf"
+   },
+   {
+    "k": "boletim",
+    "r": "Presença",
+    "t": "pdf"
+   }
+  ],
+  "filtros": [
+   "ano",
+   "mes",
+   "tipo"
+  ]
+ },
+ "atas": {
+  "titulo": "Atas",
+  "colunas": [
+   {
+    "k": "titulo",
+    "r": "Ata",
+    "t": "texto"
+   },
+   {
+    "k": "tipo",
+    "r": "Tipo",
+    "t": "texto"
+   },
+   {
+    "k": "data",
+    "r": "Sessão",
+    "t": "data"
+   },
+   {
+    "k": "pdf",
+    "r": "Ata",
+    "t": "pdf"
+   }
+  ],
+  "filtros": [
+   "ano",
+   "mes",
+   "tipo"
+  ]
+ },
+ "votacoes": {
+  "titulo": "Votações",
+  "colunas": [
+   {
+    "k": "documento",
+    "r": "Matéria",
+    "t": "texto"
+   },
+   {
+    "k": "sessao",
+    "r": "Sessão",
+    "t": "texto"
+   },
+   {
+    "k": "data",
+    "r": "Data",
+    "t": "data"
+   },
+   {
+    "k": "autoria",
+    "r": "Autor",
+    "t": "texto"
+   },
+   {
+    "k": "favoraveis",
+    "r": "A favor",
+    "t": "numero"
+   },
+   {
+    "k": "contrarios",
+    "r": "Contra",
+    "t": "numero"
+   },
+   {
+    "k": "abstencoes",
+    "r": "Abstenções",
+    "t": "numero"
+   },
+   {
+    "k": "resultado",
+    "r": "Resultado",
+    "t": "texto"
+   }
+  ],
+  "filtros": [
+   "ano",
+   "mes",
+   "resultado"
+  ]
+ },
+ "atividade-dos-vereadores": {
+  "titulo": "Atividade dos vereadores",
+  "colunas": [
+   {
+    "k": "nome",
+    "r": "Vereador",
+    "t": "texto"
+   },
+   {
+    "k": "partido",
+    "r": "Partido",
+    "t": "texto"
+   },
+   {
+    "k": "total",
+    "r": "Proposições no mandato",
+    "t": "numero"
+   },
+   {
+    "k": "presencas",
+    "r": "Presenças",
+    "t": "numero"
+   },
+   {
+    "k": "faltas",
+    "r": "Faltas",
+    "t": "numero"
+   },
+   {
+    "k": "comissoes",
+    "r": "Comissões",
+    "t": "texto"
+   }
+  ],
+  "filtros": [
+   "partido"
+  ]
+ }
+}

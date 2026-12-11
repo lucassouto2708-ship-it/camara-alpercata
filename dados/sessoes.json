@@ -1,0 +1,71 @@
+[
+  {
+    "titulo": "10ª Sessão Ordinária de 02/12/2025",
+    "tipo": "Ordinária",
+    "data": "2025-12-02",
+    "inicio": "19h00",
+    "termino": "19h16",
+    "presentes": 7,
+    "ausentes": 2,
+    "pauta": "https://camaraalpercata.mg.gov.br/doc/pauta/5",
+    "boletim": "https://camaraalpercata.mg.gov.br/doc/boletim-presenca/10",
+    "presenca": {
+      "adir-cardeira-faria": "Ausente",
+      "fiorivaldo-natal-pitol": "Presente",
+      "jeferson-correia-de-faria": "Ausente",
+      "jose-elias-siqueira-montimor": "Presente",
+      "eduardo-contim-bastos": "Presente",
+      "helio-matias-dos-reis": "Presente",
+      "marlucio-goncalves-de-oliveira": "Presente",
+      "marcos-almeida-de-souza": "Presente",
+      "marcionil-rodrigues-da-silva": "Presente"
+    },
+    "origem": "https://camaraalpercata.mg.gov.br/sessao-plenaria/5"
+  },
+  {
+    "titulo": "9ª Sessão Ordinária de 01/12/2025",
+    "tipo": "Ordinária",
+    "data": "2025-12-01",
+    "inicio": "19h00",
+    "termino": "20h58",
+    "presentes": 9,
+    "ausentes": 0,
+    "pauta": "https://camaraalpercata.mg.gov.br/doc/pauta/4",
+    "boletim": "https://camaraalpercata.mg.gov.br/doc/boletim-presenca/8",
+    "presenca": {
+      "adir-cardeira-faria": "Presente",
+      "fiorivaldo-natal-pitol": "Presente",
+      "jeferson-correia-de-faria": "Presente",
+      "jose-elias-siqueira-montimor": "Presente",
+      "eduardo-contim-bastos": "Presente",
+      "helio-matias-dos-reis": "Presente",
+      "marlucio-goncalves-de-oliveira": "Presente",
+      "marcos-almeida-de-souza": "Presente",
+      "marcionil-rodrigues-da-silva": "Presente"
+    },
+    "origem": "https://camaraalpercata.mg.gov.br/sessao-plenaria/4"
+  },
+  {
+    "titulo": "8ª Sessão Ordinária de 25/11/2025",
+    "tipo": "Ordinária",
+    "data": "2025-11-25",
+    "inicio": "18h30",
+    "termino": "19h30",
+    "presentes": 7,
+    "ausentes": 2,
+    "pauta": "https://camaraalpercata.mg.gov.br/doc/pauta/3",
+    "boletim": "https://camaraalpercata.mg.gov.br/doc/boletim-presenca/2",
+    "presenca": {
+      "adir-cardeira-faria": "Presente",
+      "fiorivaldo-natal-pitol": "Presente",
+      "jeferson-correia-de-faria": "Presente",
+      "jose-elias-siqueira-montimor": "Presente",
+      "eduardo-contim-bastos": "Presente",
+      "helio-matias-dos-reis": "Ausente",
+      "marlucio-goncalves-de-oliveira": "Presente",
+      "marcos-almeida-de-souza": "Presente",
+      "marcionil-rodrigues-da-silva": "Ausente"
+    },
+    "origem": "https://camaraalpercata.mg.gov.br/sessao-plenaria/3"
+  }
+]

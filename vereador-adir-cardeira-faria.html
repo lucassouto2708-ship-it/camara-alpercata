@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('tema') ?? 'light'; document.documentElement.style.setProperty('--escala', localStorage.getItem('escala') ?? 1); document.documentElement.classList.toggle('contraste', localStorage.getItem('contraste') === '1'); } catch {}</script>
+  <title>Adir Cardeira Faria | Câmara Municipal de Alpercata</title>
+  <meta name="description" content="PSD, Vice-Presidente">
+  <!-- Em construção: tirar esta linha quando o site for ao ar -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.png">
+  <link rel="preload" href="fontes/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="module" src="js/comum.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="faixa escuro">
+    <div class="miolo">
+      <span id="hoje"></span>
+      <div class="controles">
+        <a href="acessibilidade.html" class="simbolo" aria-label="Acessibilidade"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="1.5"/><path d="M4.500 8.500 10 10v4l-2 6.500M19.500 8.500 14 10v4l2 6.500M10 10h4"/></svg><span>Acessibilidade</span></a>
+        <button type="button" class="contraste-botao" aria-pressed="false" aria-label="Alto contraste"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button>
+        <button type="button" data-letra="-0.1" aria-label="Diminuir letra">A−</button>
+        <button type="button" data-letra="0.1" aria-label="Aumentar letra">A+</button>
+        <button type="button" class="tema">
+          <span class="para-escuro"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg><span class="visually-hidden">Ativar modo escuro</span></span>
+          <span class="para-claro"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span class="visually-hidden">Ativar modo claro</span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <header class="topo">
+    <div class="miolo">
+      <a class="marca" href="index.html"><img src="imagens/brasao/brasao.webp" alt="" width="392" height="407"><span>Câmara Municipal de <b>Alpercata</b></span></a>
+      <div class="acessos">
+        <a href="transparencia.html" data-portal><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7.500"/><path d="m21 21-5-5M13 8c-.5-1-1.500-1.500-2.500-1.500-3.500 0-3.500 4 0 4s3.500 4 0 4c-1 0-2-.5-2.500-1.500"/></svg><span>Portal da<br>Transparência</span></a>
+        <a href="sic.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.01"/></svg><span>Acesso à<br>Informação</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="barra escuro">
+    <div class="miolo">
+      <nav aria-label="Principal">
+        <button type="button" class="botao-menu" popovertarget="menu" aria-controls="menu"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        <ul id="menu" class="menu" popover="auto">
+          <li><a href="index.html">Início</a></li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-0" popovertarget="sub-0">A Câmara<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-0">
+              <li><a href="estrutura.html">Estrutura organizacional</a></li>
+              <li><a href="comissoes.html">Comissões</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/legislacoes?remissao=2&amp;ver_todos=1">Regimento Interno</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba atual" aria-expanded="false" aria-controls="sub-1" popovertarget="sub-1">Vereadores<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-1">
+              <li><a href="vereadores.html">Conheça os vereadores</a></li>
+              <li><a href="atividade-dos-vereadores.html">Proposições e presença</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-2" popovertarget="sub-2">Atividade Legislativa<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-2">
+              <li><a href="leis.html">Leis municipais</a></li>
+              <li><a href="proposicoes.html">Proposições</a></li>
+              <li><a href="sessoes.html">Sessões e pautas</a></li>
+              <li><a href="atas.html">Atas</a></li>
+              <li><a href="votacoes.html">Votações</a></li>
+              <li><a href="legislativo.html">Ver tudo</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-3" popovertarget="sub-3">Transparência<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-3">
+              <li><a href="transparencia.html">Portal da Transparência</a></li>
+              <li><a href="transparencia.html">O que é publicado</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/diario-oficial">Diário Oficial</a></li>
+              <li><a href="dados-abertos.html">Dados abertos</a></li>
+              <li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-4" popovertarget="sub-4">Comunicação<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-4">
+              <li><a href="noticias.html">Notícias</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/galeria/videos">Vídeos</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/agendas">Agenda</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-5" popovertarget="sub-5">Atendimento<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-5">
+              <li><a href="contato.html">Contato e horário</a></li>
+              <li><a href="sic.html">Acesso à Informação (e-SIC)</a></li>
+              <li><a href="ouvidoria.html">Ouvidoria</a></li>
+              <li><a href="carta-de-servicos.html">Carta de Serviços</a></li>
+              <li><a href="perguntas.html">Perguntas frequentes</a></li>
+              <li><a href="privacidade.html">Privacidade e LGPD</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <a class="lupa" href="busca.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Pesquisar</a>
+    </div>
+  </div>
+  <main id="conteudo">
+    <div class="cab-pagina escuro">
+      <div class="miolo">
+        <nav aria-label="Você está em"><ol class="caminho"><li><a href="index.html">Início</a></li><li><a href="vereadores.html">Vereadores</a></li><li aria-current="page">Adir Cardeira Faria</li></ol></nav>
+        <h1>Adir Cardeira Faria</h1>
+        <p>PSD, Vice-Presidente</p>
+      </div>
+    </div>
+    <div class="miolo corpo">
+      <div class="perfil">
+      <div><img src="imagens/vereadores/padronizadas/adir-cardeira-faria.webp" alt="Foto de Adir Cardeira Faria" width="300" height="400">
+        <dl><dt>Partido</dt><dd>PSD</dd><dt>Cargo na Mesa</dt><dd>Vice-Presidente</dd><dt>Mandatos</dt><dd>2025 a 2028, PSD</dd><dd>2021 a 2024, PSC</dd><dt>Comissões</dt><dd>Comissão de Finanças, Contas, Patrimônio e Orçamento (relator)</dd><dt>Contato</dt><dd><a href="mailto:secretaria@camaraalpercata.mg.gov.br">Secretaria da Câmara</a></dd></dl></div>
+      <div class="texto"><h2>Trajetória</h2><p>Foi eleito em 2020 pelo PSC com 127 votos e está no segundo mandato seguido. É o vice-presidente da Câmara.</p>
+        <h2>Presença nas sessões</h2><ul class="presenca"><li><span>10ª Sessão Ordinária de 02/12/2025</span><b class="nao">Ausente</b></li><li><span>9ª Sessão Ordinária de 01/12/2025</span><b class="sim">Presente</b></li><li><span>8ª Sessão Ordinária de 25/11/2025</span><b class="sim">Presente</b></li></ul>
+        <h2>Últimas proposições</h2><p class="nota">8 no total, como autor ou coautor</p><ul class="materias soltas"><li><h3>Indicação nº 09/2026</h3><p>Solicita ao Poder Executivo Municipal a viabilização de meios legais e execução de obras de calçamento rural e/ou cascalhamento no Córrego dos Matilde, interligando o Bairro Acampamento ao Bairro Cidade Nova.</p><p class="meta">13/04/2026</p></li><li><h3>Requerimento nº 02/2026</h3><p>solicita um transporte Escolar que busque os alunos no Bairro Boa Esperança, Município de Alpercata/MG.</p><p class="meta">23/02/2026, como coautor</p></li><li><h3>Indicação nº 01/2026</h3><p>Solicita a realização de estudo de viabilidade técnica, operacional e financeira visando à implementação de transporte regular para os munícipes de Alpercata que exercem suas atividades laborais na cidade de Governador Valadares/MG.</p><p class="meta">23/02/2026, como coautor</p></li><li><h3>Indicação nº 02/2026</h3><p>Indicamos ao Chefe do Executivo Municipal, que analise a viabilidade junto ao órgão competente, o Cascalhamento de todas as Estradas da Zona Rural do Município de Alpercata/MG.</p><p class="meta">10/02/2026</p></li></ul>
+        </div>
+      </div>
+    </div>
+  </main>
+  <svg class="morros-rodape" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="m1" d="M0 62C150 20 300 14 470 46S760 96 930 52s330-44 510 2V120H0Z"/>
+    <path class="m2" d="M0 96c180-30 330-34 520-12s330 14 500-12 280-18 420 6V120H0Z"/>
+  </svg>
+  <footer class="rodape escuro">
+    <div class="miolo">
+      <div class="id">
+        <img src="imagens/brasao/brasao.webp" alt="" width="392" height="407" loading="lazy">
+        <p><b>Câmara Municipal de Alpercata</b><br>Rua Cristiano Flores, 90, Centro<br>CEP 35138-000, Alpercata, MG<br>CNPJ 01.600.331/0001-25<br>(33) 3402-0100<br>Segunda a sexta, 8h às 11h e 13h às 17h</p>
+      </div>
+      <div><h2>Transparência</h2><ul><li><a href="transparencia.html" data-portal>Portal da Transparência</a></li><li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li><li><a href="dados-abertos.html">Dados abertos</a></li><li><a href="privacidade.html">Privacidade e LGPD</a></li></ul></div>
+      <div><h2>Cidadão</h2><ul><li><a href="sic.html">Acesso à Informação</a></li><li><a href="ouvidoria.html">Ouvidoria</a></li><li><a href="carta-de-servicos.html">Carta de Serviços</a></li><li><a href="mapa-do-site.html">Mapa do site</a></li></ul></div>
+      <div><h2>Redes sociais</h2><ul><li><a href="https://www.facebook.com/camaradealpercata">Facebook</a></li><li><a href="https://www.instagram.com/camaradealpercata/">Instagram</a></li><li><a href="https://www.youtube.com/channel/UCv_xw40Io1p6D7uEZSzVf6A">YouTube</a></li></ul></div>
+      <p class="fim">Versão de demonstração. O site oficial é <a class="oficial" href="https://camaraalpercata.mg.gov.br">camaraalpercata.mg.gov.br</a>. <a class="area" href="painel/index.html">Área da secretaria</a></p>
+    </div>
+  </footer>
+</body>
+</html>

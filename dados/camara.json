@@ -1,0 +1,34 @@
+{
+  "nome": "Câmara Municipal de Alpercata",
+  "municipio": "Alpercata",
+  "uf": "MG",
+  "cnpj": "01.600.331/0001-25",
+  "endereco": {
+    "logradouro": "Rua Cristiano Flores, 90",
+    "bairro": "Centro",
+    "cep": "35138-000"
+  },
+  "telefone": "(33) 3402-0100",
+  "email": "secretaria@camaraalpercata.mg.gov.br",
+  "horario": "Segunda a sexta-feira, das 8h às 11h e das 13h às 17h",
+  "lema": "Transparência, Participação e Compromisso com o Cidadão.",
+  "redes": {
+    "facebook": "https://www.facebook.com/camaradealpercata",
+    "instagram": "https://www.instagram.com/camaradealpercata/",
+    "youtube": "https://www.youtube.com/channel/UCv_xw40Io1p6D7uEZSzVf6A"
+  },
+  "sistemasExternos": {
+    "ouvidoria": "https://cmalpercata.gwouvidoria.com.br/",
+    "transparencia": null
+  },
+  "esic": {
+    "prazoDias": 20,
+    "prorrogacaoDias": 10,
+    "prazoRecursoDias": 10,
+    "lei": "Lei Federal nº 12.527/2011"
+  },
+  "brasao": {
+    "lei": "1962-12-30",
+    "instalacao": "1963-03-01"
+  }
+}

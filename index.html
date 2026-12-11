@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('tema') ?? 'light'; document.documentElement.style.setProperty('--escala', localStorage.getItem('escala') ?? 1); document.documentElement.classList.toggle('contraste', localStorage.getItem('contraste') === '1'); } catch {}</script>
+  <title>Câmara Municipal de Alpercata</title>
+  <meta name="description" content="Pesquise leis, projetos e vereadores de Alpercata, MG. Acompanhe as votações e fale com a Câmara.">
+  <!-- Em construção: tirar esta linha quando o site for ao ar -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.png">
+  <link rel="preload" href="fontes/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="module" src="js/comum.js"></script>
+  <script type="module" src="js/inicio.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="faixa escuro">
+    <div class="miolo">
+      <span id="hoje"></span>
+      <div class="controles">
+        <a href="acessibilidade.html" class="simbolo" aria-label="Acessibilidade"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="1.5"/><path d="M4.500 8.500 10 10v4l-2 6.500M19.500 8.500 14 10v4l2 6.500M10 10h4"/></svg><span>Acessibilidade</span></a>
+        <button type="button" class="contraste-botao" aria-pressed="false" aria-label="Alto contraste"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button>
+        <button type="button" data-letra="-0.1" aria-label="Diminuir letra">A−</button>
+        <button type="button" data-letra="0.1" aria-label="Aumentar letra">A+</button>
+        <button type="button" class="tema">
+          <span class="para-escuro"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg><span class="visually-hidden">Ativar modo escuro</span></span>
+          <span class="para-claro"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span class="visually-hidden">Ativar modo claro</span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <header class="topo">
+    <div class="miolo">
+      <a class="marca" href="index.html"><img src="imagens/brasao/brasao.webp" alt="" width="392" height="407"><span>Câmara Municipal de <b>Alpercata</b></span></a>
+      <div class="acessos">
+        <a href="transparencia.html" data-portal><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7.500"/><path d="m21 21-5-5M13 8c-.5-1-1.500-1.500-2.500-1.500-3.500 0-3.500 4 0 4s3.500 4 0 4c-1 0-2-.5-2.500-1.500"/></svg><span>Portal da<br>Transparência</span></a>
+        <a href="sic.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.01"/></svg><span>Acesso à<br>Informação</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="barra escuro">
+    <div class="miolo">
+      <nav aria-label="Principal">
+        <button type="button" class="botao-menu" popovertarget="menu" aria-controls="menu"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        <ul id="menu" class="menu" popover="auto">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-0" popovertarget="sub-0">A Câmara<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-0">
+              <li><a href="estrutura.html">Estrutura organizacional</a></li>
+              <li><a href="comissoes.html">Comissões</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/legislacoes?remissao=2&amp;ver_todos=1">Regimento Interno</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-1" popovertarget="sub-1">Vereadores<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-1">
+              <li><a href="vereadores.html">Conheça os vereadores</a></li>
+              <li><a href="atividade-dos-vereadores.html">Proposições e presença</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-2" popovertarget="sub-2">Atividade Legislativa<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-2">
+              <li><a href="leis.html">Leis municipais</a></li>
+              <li><a href="proposicoes.html">Proposições</a></li>
+              <li><a href="sessoes.html">Sessões e pautas</a></li>
+              <li><a href="atas.html">Atas</a></li>
+              <li><a href="votacoes.html">Votações</a></li>
+              <li><a href="legislativo.html">Ver tudo</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-3" popovertarget="sub-3">Transparência<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-3">
+              <li><a href="transparencia.html">Portal da Transparência</a></li>
+              <li><a href="transparencia.html">O que é publicado</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/diario-oficial">Diário Oficial</a></li>
+              <li><a href="dados-abertos.html">Dados abertos</a></li>
+              <li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-4" popovertarget="sub-4">Comunicação<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-4">
+              <li><a href="noticias.html">Notícias</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/galeria/videos">Vídeos</a></li>
+              <li><a href="https://camaraalpercata.mg.gov.br/agendas">Agenda</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-5" popovertarget="sub-5">Atendimento<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-5">
+              <li><a href="contato.html">Contato e horário</a></li>
+              <li><a href="sic.html">Acesso à Informação (e-SIC)</a></li>
+              <li><a href="ouvidoria.html">Ouvidoria</a></li>
+              <li><a href="carta-de-servicos.html">Carta de Serviços</a></li>
+              <li><a href="perguntas.html">Perguntas frequentes</a></li>
+              <li><a href="privacidade.html">Privacidade e LGPD</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <a class="lupa" href="busca.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Pesquisar</a>
+    </div>
+  </div>
+  <main id="conteudo">
+    <section class="abertura escuro">
+      <div class="miolo">
+        <div class="chamada">
+        <h1>Acompanhe o que a Câmara decide por Alpercata</h1>
+        <p class="sub">Leis, votações, gastos e vereadores, abertos para qualquer pessoa consultar.</p>
+        <form class="busca-caixa" action="busca.html" role="search">
+          <fieldset class="busca-abas">
+            <legend class="visually-hidden">Onde pesquisar</legend>
+            <label><input type="radio" name="tipo" value="" checked>Tudo</label>
+            <label><input type="radio" name="tipo" value="leis">Leis</label>
+            <label><input type="radio" name="tipo" value="proposicoes">Proposições</label>
+            <label><input type="radio" name="tipo" value="vereadores">Vereadores</label>
+          </fieldset>
+          <div class="busca">
+            <label class="visually-hidden" for="q">O que você procura?</label>
+            <input id="q" name="q" type="search" placeholder="Assunto, número ou nome" autocomplete="off" enterkeyhint="search">
+            <button><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>Pesquisar</span></button>
+          </div>
+        </form>
+        <p class="apoio"><span>Exemplos:</span> <a href="busca.html?q=rural">rural</a> <a href="busca.html?q=sa%C3%BAde">saúde</a> <a href="busca.html?q=conselho+tutelar">conselho tutelar</a></p>
+        </div>
+        <section class="agora" aria-labelledby="t-agora">
+          <h2 id="t-agora">O que passou pela Câmara</h2>
+          <ul id="agora"></ul>
+          <a class="ver" href="proposicoes.html">Ver todas as proposições</a>
+        </section>
+      </div>
+      <svg class="paisagem" viewBox="0 0 1440 480" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <defs><radialGradient id="luz"><stop offset=".3" stop-color="#fed235" stop-opacity=".7"/><stop offset="1" stop-color="#fed235" stop-opacity="0"/></radialGradient></defs>
+        <g class="estrelas"><circle cx="1131" cy="-43" r="1.6"/><circle cx="849" cy="-83" r="2.2"/><circle cx="896" cy="67" r="2.2"/><circle cx="859" cy="139" r="1.2"/><circle cx="838" cy="-76" r="1.6"/><circle cx="1228" cy="-85" r="1.2"/><circle cx="892" cy="162" r="1.6"/><circle cx="860" cy="169" r="1.2"/><circle cx="1028" cy="178" r="1.2"/><circle cx="1390" cy="179" r="1.6"/><circle cx="850" cy="-7" r="1.2"/><circle cx="1370" cy="-52" r="1.6"/><circle cx="1229" cy="-47" r="2.2"/><circle cx="920" cy="172" r="1.6"/><circle cx="1373" cy="-28" r="1.2"/><circle cx="1395" cy="172" r="2.2"/><circle cx="992" cy="70" r="1.2"/><circle cx="1360" cy="-88" r="2.2"/><circle cx="861" cy="-15" r="1.6"/><circle cx="1344" cy="98" r="1.6"/><circle cx="1276" cy="179" r="1.6"/><circle cx="1170" cy="33" r="1.2"/><circle cx="984" cy="4" r="1.2"/><circle cx="1388" cy="33" r="2.2"/><circle cx="1306" cy="55" r="2.2"/><circle cx="1259" cy="27" r="2.2"/><circle cx="874" cy="-60" r="2.2"/><circle cx="1228" cy="-36" r="1.6"/><circle cx="955" cy="130" r="1.6"/><circle cx="840" cy="-81" r="2.2"/><circle cx="1386" cy="40" r="1.6"/><circle cx="1158" cy="184" r="1.6"/><circle cx="1393" cy="113" r="1.2"/><circle cx="895" cy="18" r="1.6"/><circle cx="866" cy="-89" r="2.2"/><circle cx="1117" cy="175" r="2.2"/><circle cx="1256" cy="25" r="2.2"/><circle cx="1195" cy="57" r="1.2"/><circle cx="1272" cy="61" r="1.2"/><circle cx="1425" cy="-61" r="1.6"/><circle cx="860" cy="-9" r="1.6"/><circle cx="932" cy="6" r="1.6"/><circle cx="1200" cy="134" r="1.2"/><circle cx="970" cy="109" r="1.6"/><circle cx="1362" cy="22" r="1.2"/><circle cx="1240" cy="161" r="1.6"/></g>
+        <g class="nascente">
+          <circle class="halo" cx="1130" cy="250" r="290"/>
+          <path class="raios" stroke-width="6" stroke-linecap="round" d="M1232 250L1290 250M1227 218L1325 187M1213 190L1259 156M1190 167L1250 84M1162 153L1179 98M1130 148L1130 45M1098 153L1081 98M1070 167L1010 84M1047 190L1001 156M1033 218L935 187M1028 250L970 250M1033 282L935 313M1047 310L1001 344M1070 333L1010 416M1098 347L1081 402M1130 352L1130 455M1162 347L1179 402M1190 333L1250 416M1213 310L1259 344M1227 282L1325 313"/>
+          <circle class="astro" cx="1130" cy="250" r="80"/>
+          <g class="crateras"><circle cx="1104" cy="222" r="14"/><circle cx="1150" cy="240" r="9"/><circle cx="1122" cy="268" r="11"/><circle cx="1160" cy="206" r="6"/></g>
+        </g>
+        <path class="m1" d="M0 350C120 320 190 282 290 288S430 340 520 320 680 256 790 266s150 62 240 34 170-84 250-70 110 40 160 44V640H0Z"/>
+        <path class="m2" d="M0 386c150-30 260-6 400-14s260-52 400-40 190 40 320 26 210-40 320-26V640H0Z"/>
+      </svg>
+    </section>
+
+    <section aria-labelledby="t-atalhos">
+      <div class="miolo">
+        <h2 id="t-atalhos" class="visually-hidden">Acesso rápido</h2>
+        <ul class="atalhos">
+          <li><a href="transparencia.html"><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7.500"/><path d="m21 21-5-5M13 8c-.5-1-1.500-1.500-2.500-1.500-3.500 0-3.500 4 0 4s3.500 4 0 4c-1 0-2-.5-2.500-1.500"/></svg></span>Portal da Transparência</a></li>
+          <li><a href="leis.html"><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3Zm0 13a3 3 0 0 1 3-3h11"/></svg></span>Leis municipais</a></li>
+          <li><a href="proposicoes.html"><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6Zm8 0v5h5M9 13h7M9 17h5"/></svg></span>Proposições</a></li>
+          <li><a href="sessoes.html"><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.500 20a6.500 6.500 0 0 1 13 0M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500a6.500 6.500 0 0 1 3.500 5.500"/></svg></span>Sessões e pautas</a></li>
+          <li><a href="atas.html"><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m13 4 7 7M10 7l7 7M11.500 5.500l-3 3 7 7 3-3M11 12l-7 7M3 21h9"/></svg></span>Atas</a></li>
+          <li><a href="https://camaraalpercata.mg.gov.br/diario-oficial"><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2Zm13 4h3v8a2 2 0 0 1-4 0M7.500 9h6M7.500 13h6"/></svg></span>Diário Oficial</a></li>
+          <li><a href="sic.html"><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.01"/></svg></span>Pedir informação</a></li>
+          <li><a href="ouvidoria.html"><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4Z"/></svg></span>Ouvidoria</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="t-not">
+      <div class="miolo carrossel" id="carrossel-noticias" data-revela>
+        <div class="topo-secao"><h2 id="t-not">Notícias</h2><a href="noticias.html">Ver todas</a></div>
+        <div class="palco"><ul id="noticias" class="trilho" tabindex="0" aria-label="Notícias em destaque"></ul></div>
+        <div class="comandos">
+          <button type="button" class="pausa" aria-label="Pausar troca automática"><svg class="icone parar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="icone tocar" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z"/></svg></button>
+          <div class="pontos" role="group" aria-label="Escolher notícia"></div>
+          <div class="setas"><button type="button" data-ir="-1" aria-label="Notícia anterior"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" data-ir="1" aria-label="Próxima notícia"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+          <p class="visually-hidden" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa-numeros escuro" aria-label="O acervo da Câmara">
+      <!-- Totais do site oficial em 11/12/2026; com o back, passam a vir do banco -->
+      <div class="miolo"><div class="numeros" data-revela>
+        <a href="leis.html"><b>1.039</b>leis municipais</a>
+        <a href="proposicoes.html"><b>268</b>proposições</a>
+        <a href="vereadores.html"><b>9</b>vereadores</a>
+        <a href="noticias.html"><b>198</b>notícias</a>
+      </div></div>
+    </section>
+
+    <section class="secao">
+      <div class="miolo duas" data-revela>
+        <div>
+          <div class="topo-secao"><h2>Proposições recentes</h2><a href="proposicoes.html">Ver todas</a></div>
+          <ul id="materias" class="materias"></ul>
+        </div>
+        <div class="quadro">
+          <div class="topo-secao"><h2>Como foi votado</h2><p class="nota" id="votos-sessao"></p></div>
+          <ul id="votos" class="votos"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao tom galeria" id="vereadores" aria-labelledby="t-ver">
+      <div class="carrossel" id="carrossel-vereadores" data-revela>
+        <div class="miolo"><div class="topo-secao"><div><h2 id="t-ver">Vereadores</h2><p class="nota">Mandato de 2025 a 2028. Arraste para ver todos ou <a href="vereadores.html">abra a lista</a>.</p></div><div class="setas"><button type="button" data-ir="-1" aria-label="Vereador anterior"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" data-ir="1" aria-label="Próximo vereador"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div></div></div>
+        <ul id="lista-vereadores" class="trilho" aria-label="Vereadores"></ul>
+        <div class="miolo"><div class="progresso" aria-hidden="true"></div><p class="visually-hidden" role="status"></p></div>
+      </div>
+    </section>
+
+    <section class="secao" id="comissoes" aria-labelledby="t-com">
+      <div class="miolo" data-revela>
+        <div class="topo-secao"><h2 id="t-com">Comissões</h2><p class="nota">Composição até 31/12/2026</p></div>
+        <div class="guias" id="abas-comissoes" role="tablist" aria-labelledby="t-com"></div>
+        <div id="painel-comissao" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <section class="secao faixa-transparencia escuro" aria-labelledby="t-tr">
+      <div class="miolo" data-revela>
+        <div class="topo-secao"><div><h2 id="t-tr">Veja para onde vai o dinheiro</h2><p>Receitas, despesas, salários, diárias, licitações e contratos da Câmara, sem login e sem cadastro.</p></div><a class="botao grande" href="transparencia.html" data-portal>Abrir o Portal da Transparência</a></div>
+        <a class="radar" href="https://radardatransparencia.atricon.org.br/"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12 18 6M12 12a1 1 0 1 0 0 .01M5 5a10 10 0 1 0 14 0M8 8a6 6 0 1 0 8 0"/></svg><span><b>Radar da Transparência Pública</b>Veja a nota da Câmara na avaliação nacional dos Tribunais de Contas</span></a>
+      </div>
+    </section>
+
+    <section class="secao tom" id="atendimento" aria-labelledby="t-at">
+      <div class="miolo duas iguais" data-revela>
+        <div class="contato">
+          <h2 id="t-at">Fale com a Câmara</h2>
+          <dl>
+            <div><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.500"/></svg></span><dt>Endereço</dt><dd>Rua Cristiano Flores, 90, Centro. <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Cristiano+Flores+90+Alpercata+MG">Ver no mapa</a></dd></div>
+            <div><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><dt>Horário</dt><dd>Segunda a sexta, das 8h às 11h e das 13h às 17h</dd></div>
+            <div><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span><dt>Telefone</dt><dd><a href="tel:+553334020100">(33) 3402-0100</a></dd></div>
+            <div><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3Zm0 0 9 7 9-7"/></svg></span><dt>E-mail</dt><dd><a href="mailto:secretaria@camaraalpercata.mg.gov.br">secretaria@camaraalpercata.mg.gov.br</a></dd></div>
+            <div><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4Z"/></svg></span><dt>Reclamação, sugestão ou denúncia</dt><dd><a href="ouvidoria.html">Abrir a Ouvidoria</a></dd></div>
+          </dl>
+        </div>
+        <div>
+          <div class="topo-secao"><h2>Perguntas frequentes</h2><a href="perguntas.html">Ver todas</a></div>
+          <ul id="perguntas" class="perguntas"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="ficha" closedby="any" aria-labelledby="ficha-nome">
+    <form method="dialog"><button class="fechar" aria-label="Fechar" autofocus><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+    <div id="ficha-corpo" class="ficha"></div>
+  </dialog>
+  <svg class="morros-rodape sobre-tom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="m1" d="M0 62C150 20 300 14 470 46S760 96 930 52s330-44 510 2V120H0Z"/>
+    <path class="m2" d="M0 96c180-30 330-34 520-12s330 14 500-12 280-18 420 6V120H0Z"/>
+  </svg>
+  <footer class="rodape escuro">
+    <div class="miolo">
+      <div class="id">
+        <img src="imagens/brasao/brasao.webp" alt="" width="392" height="407" loading="lazy">
+        <p><b>Câmara Municipal de Alpercata</b><br>Rua Cristiano Flores, 90, Centro<br>CEP 35138-000, Alpercata, MG<br>CNPJ 01.600.331/0001-25<br>(33) 3402-0100<br>Segunda a sexta, 8h às 11h e 13h às 17h</p>
+      </div>
+      <div><h2>Transparência</h2><ul><li><a href="transparencia.html" data-portal>Portal da Transparência</a></li><li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li><li><a href="dados-abertos.html">Dados abertos</a></li><li><a href="privacidade.html">Privacidade e LGPD</a></li></ul></div>
+      <div><h2>Cidadão</h2><ul><li><a href="sic.html">Acesso à Informação</a></li><li><a href="ouvidoria.html">Ouvidoria</a></li><li><a href="carta-de-servicos.html">Carta de Serviços</a></li><li><a href="mapa-do-site.html">Mapa do site</a></li></ul></div>
+      <div><h2>Redes sociais</h2><ul><li><a href="https://www.facebook.com/camaradealpercata">Facebook</a></li><li><a href="https://www.instagram.com/camaradealpercata/">Instagram</a></li><li><a href="https://www.youtube.com/channel/UCv_xw40Io1p6D7uEZSzVf6A">YouTube</a></li></ul></div>
+      <p class="fim">Versão de demonstração. O site oficial é <a class="oficial" href="https://camaraalpercata.mg.gov.br">camaraalpercata.mg.gov.br</a>. <a class="area" href="painel/index.html">Área da secretaria</a></p>
+    </div>
+  </footer>
+</body>
+</html>
