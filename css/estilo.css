@@ -745,6 +745,38 @@ a.pessoa, a.membro { color: var(--texto); text-decoration: none; cursor: pointer
   .regimento .inciso { padding-inline-start: .75rem; } .regimento .alinea { padding-inline-start: 1.5rem; }
 }
 
+/* Horário por turno */
+.turnos { display: grid; gap: .25rem; margin-block-start: .375rem; } .contato dl .turnos { margin-block-start: .25rem; }
+.turnos span { display: grid; grid-template-columns: 4.25rem auto; justify-content: start; } .turnos b { font-weight: 500; color: var(--suave); }
+.rodape .turnos b { color: inherit; } .rodape .turnos { gap: 0; margin: 0; }
+
+/* ---------- Nossa História */
+.abre-historia { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 1.5rem 3rem; overflow: hidden; padding: clamp(1.5rem, 4vw, 3.5rem); border-radius: 16px; background: linear-gradient(150deg, var(--barra), var(--barra-forte)); color: #fff; }
+.abre-historia h2 { font-size: clamp(1.75rem, 1.2rem + 2.6vw, 3rem); font-weight: 780; font-stretch: 118%; line-height: 1.08; margin-block-end: 1.25rem; } .abre-historia p { font-size: 1.1875rem; line-height: 1.6; } .abre-historia p + p { margin-block-start: .875rem; }
+.sandalia { inline-size: 100%; max-inline-size: 24rem; margin-inline: auto; } .sandalia .disco { fill: #fed235; } .sandalia .sola { fill: #7a4420; } .sandalia .costura { fill: #a9683a; stroke: #f0cf9b; stroke-width: 2.5; stroke-dasharray: 7 6; } .sandalia .tira { fill: #5a2f14; } .sandalia .fina { fill: none; stroke: #5a2f14; stroke-width: 11; stroke-linecap: round; }
+.quase { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } .quase li { padding: 1.25rem; border-radius: 12px; background: var(--fundo-2); } .quase li { border-block-start: 4px solid var(--sol); } .quase h3 { margin-block-end: .5rem; font-size: 1.25rem; font-weight: 700; font-stretch: 108%; } .quase p { color: var(--suave); line-height: 1.45; font-size: 1rem; }
+.contraste .abre-historia, .contraste .camara-historia { border: 1px solid #fff; }
+.tempo { position: relative; margin: 0; padding: 0; list-style: none; }
+.tempo::before, .tempo::after { content: ""; position: absolute; inset-block: 1.5rem; inset-inline-start: calc(11.5rem - 1.5px); inline-size: 3px; background: var(--linha); } .tempo::after { background: var(--verde); transform-origin: top; }
+.tempo li { position: relative; z-index: 1; display: grid; grid-template-columns: 9.5rem 16rem 1fr; column-gap: 2.5rem; padding-block: 1.375rem; align-items: baseline; }
+.tempo li::after { content: ""; position: absolute; inset-block-start: 2.1rem; inset-inline-start: calc(11.5rem - .5rem); inline-size: 1rem; block-size: 1rem; border: 3px solid var(--verde); border-radius: 50%; background: var(--fundo); }
+.tempo .forte::after { background: var(--sol); }
+.tempo .ano { color: var(--verde); font-size: 1.875rem; font-weight: 780; font-stretch: 116%; line-height: 1.1; text-align: end; } .tempo li:first-child .ano { font-size: 1.25rem; }
+.tempo h3 { margin-inline-start: 1.5rem; font-size: 1.375rem; } .tempo li > p:last-child { color: var(--suave); }
+@supports (animation-timeline: view()) { .tempo::after { animation: crescer linear both; animation-timeline: view(); animation-range: entry 60% exit 10%; } }
+@keyframes crescer { from { scale: 1 0; } }
+.camara-historia { display: grid; grid-template-columns: 1.5fr 1fr; gap: 2rem 3.5rem; align-items: center; padding: clamp(1.5rem, 4vw, 3rem); border-radius: 16px; background: var(--fundo-2); } .camara-historia h2 { margin: 0 0 .75rem; } .camara-historia p + p { margin-block-start: .875rem; }
+.saidas a { background: var(--cartao); }
+.fatos { display: grid; gap: 1.25rem; } .fatos li { display: grid; grid-template-columns: 7rem 1fr; gap: 1.25rem; align-items: center; line-height: 1.35; } .fatos b { color: var(--verde); font-size: 2.5rem; font-weight: 780; font-stretch: 116%; line-height: 1; text-align: end; }
+.familias { display: grid; grid-template-columns: 1fr 1.3fr .8fr; gap: 1.5rem 2.5rem; margin-block-start: 1.5rem; } .familias h3 { font-size: 1.1875rem; } .familias p { color: var(--suave); font-size: 1rem; line-height: 1.5; } .familias ul { display: flex; flex-wrap: wrap; gap: .5rem; margin-block-start: .875rem; } .familias li { padding: .375rem .875rem; border-radius: 2rem; background: var(--verde-claro); color: var(--verde); font-weight: 650; }
+.terra { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
+@media (max-width: 60rem) { .quase { grid-template-columns: repeat(2, minmax(0, 1fr)); } .familias { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 48rem) {
+  .abre-historia, .camara-historia, .terra { grid-template-columns: minmax(0, 1fr); } .sandalia { max-inline-size: 15rem; }
+  .tempo::before, .tempo::after { inset-inline-start: .4375rem; } .tempo li { grid-template-columns: minmax(0, 1fr); gap: .25rem; padding-inline-start: 2rem; } .tempo li::after { inset-inline-start: 0; inset-block-start: 1.6rem; } .tempo .ano { font-size: 1.5rem; text-align: start; } .tempo h3 { margin: 0; } .fatos b { text-align: start; }
+}
+@media (max-width: 30rem) { .quase { grid-template-columns: minmax(0, 1fr); } }
+
 /* ---------- Rodapé: os morros fecham a página */
 .morros-rodape { inline-size: 100%; block-size: clamp(3.5rem, 8vw, 7rem); margin-block-end: -2px; }
 .sobre-tom { background: var(--fundo-2); }

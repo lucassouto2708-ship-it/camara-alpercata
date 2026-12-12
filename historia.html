@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('tema') ?? 'light'; document.documentElement.style.setProperty('--escala', localStorage.getItem('escala') ?? 1); document.documentElement.classList.toggle('contraste', localStorage.getItem('contraste') === '1'); } catch {}</script>
+  <title>Nossa História | Câmara Municipal de Alpercata</title>
+  <meta name="description" content="Como um acampamento de estrada virou Alpercata.">
+  <!-- Em construção: tirar esta linha quando o site for ao ar -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.png">
+  <link rel="preload" href="fontes/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="module" src="js/comum.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="faixa escuro">
+    <div class="miolo">
+      <span id="hoje"></span>
+      <div class="controles">
+        <a href="acessibilidade.html" class="simbolo" aria-label="Acessibilidade"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="1.5"/><path d="M4.500 8.500 10 10v4l-2 6.500M19.500 8.500 14 10v4l2 6.500M10 10h4"/></svg><span>Acessibilidade</span></a>
+        <button type="button" class="contraste-botao" aria-pressed="false" aria-label="Alto contraste"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button>
+        <button type="button" data-letra="-0.1" aria-label="Diminuir letra">A−</button>
+        <button type="button" data-letra="0.1" aria-label="Aumentar letra">A+</button>
+        <button type="button" class="tema">
+          <span class="para-escuro"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg><span class="visually-hidden">Ativar modo escuro</span></span>
+          <span class="para-claro"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span class="visually-hidden">Ativar modo claro</span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <header class="topo">
+    <div class="miolo">
+      <a class="marca" href="index.html"><img src="imagens/brasao/brasao.webp" alt="" width="392" height="407"><span>Câmara Municipal de <b>Alpercata</b></span></a>
+      <div class="acessos">
+        <a href="transparencia.html" data-portal><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7.500"/><path d="m21 21-5-5M13 8c-.5-1-1.500-1.500-2.500-1.500-3.500 0-3.500 4 0 4s3.500 4 0 4c-1 0-2-.5-2.500-1.500"/></svg><span>Portal da<br>Transparência</span></a>
+        <a href="sic.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.01"/></svg><span>Acesso à<br>Informação</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="barra escuro">
+    <div class="miolo">
+      <nav aria-label="Principal">
+        <button type="button" class="botao-menu" popovertarget="menu" aria-controls="menu"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        <ul id="menu" class="menu" popover="auto">
+          <li><a href="index.html">Início</a></li>
+          <li>
+            <button type="button" class="aba atual" aria-expanded="false" aria-controls="sub-0" popovertarget="sub-0">A Câmara<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-0">
+              <li><a href="historia.html" aria-current="page">Nossa História</a></li>
+              <li><a href="estrutura.html">Estrutura organizacional</a></li>
+              <li><a href="comissoes.html">Comissões</a></li>
+              <li><a href="regimento.html">Regimento Interno</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-1" popovertarget="sub-1">Vereadores<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-1">
+              <li><a href="vereadores.html">Conheça os vereadores</a></li>
+              <li><a href="atividade-dos-vereadores.html">Proposições e presença</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-2" popovertarget="sub-2">Atividade Legislativa<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-2">
+              <li><a href="leis.html">Leis municipais</a></li>
+              <li><a href="proposicoes.html">Proposições</a></li>
+              <li><a href="sessoes.html">Sessões e pautas</a></li>
+              <li><a href="atas.html">Atas</a></li>
+              <li><a href="votacoes.html">Votações</a></li>
+              <li><a href="legislativo.html">Ver tudo</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-3" popovertarget="sub-3">Transparência<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-3">
+              <li><a href="transparencia.html">Portal da Transparência</a></li>
+              <li><a href="transparencia.html">O que é publicado</a></li>
+              <li><a href="diario-oficial.html">Diário Oficial</a></li>
+              <li><a href="dados-abertos.html">Dados abertos</a></li>
+              <li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-4" popovertarget="sub-4">Comunicação<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-4">
+              <li><a href="noticias.html">Notícias</a></li>
+              <li><a href="agenda.html">Agenda</a></li>
+              <li><a href="videos.html">Vídeos</a></li>
+            </ul>
+          </li>
+          <li>
+            <button type="button" class="aba" aria-expanded="false" aria-controls="sub-5" popovertarget="sub-5">Atendimento<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="sub-5">
+              <li><a href="contato.html">Contato e horário</a></li>
+              <li><a href="sic.html">Acesso à Informação (e-SIC)</a></li>
+              <li><a href="ouvidoria.html">Ouvidoria</a></li>
+              <li><a href="carta-de-servicos.html">Carta de Serviços</a></li>
+              <li><a href="perguntas.html">Perguntas frequentes</a></li>
+              <li><a href="privacidade.html">Privacidade e LGPD</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <a class="lupa" href="busca.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Pesquisar</a>
+    </div>
+  </div>
+  <main id="conteudo">
+    <div class="cab-pagina escuro">
+      <div class="miolo">
+        <nav aria-label="Você está em"><ol class="caminho"><li><a href="index.html">Início</a></li><li aria-current="page">Nossa História</li></ol></nav>
+        <h1>Nossa História</h1>
+        <p>Como um acampamento de estrada virou Alpercata.</p>
+      </div>
+    </div>
+    <div class="miolo corpo">
+      <section class="abre-historia escuro">
+        <div><h2>A cidade que ganhou o nome de uma sandália</h2>
+          <p>Gabriel Lopes morava na virada da serra e só andava de alpercata, um tipo de sandália. O apelido pegou: <b>Gabriel Precata</b>.</p>
+          <p>Quando a estrada chegou, o acampamento dos operários levou o apelido dele. Depois foi a vez do povoado e, com a grafia corrigida, da cidade inteira.</p></div>
+        <svg class="sandalia" viewBox="0 0 420 360" aria-hidden="true">
+          <circle cx="210" cy="180" r="168" class="disco"/>
+          <g transform="rotate(-14 140 190)">
+            <path class="sola" d="M140 48c36 0 56 33 52 76-3 32-14 49-11 81 3 33 11 45 8 72-3 30-22 49-48 49s-46-18-49-48c-3-28 5-41 5-73 0-33-13-50-15-82-3-43 20-75 58-75Z"/>
+            <path class="costura" d="M140 60c29 0 43 28 40 63-3 31-14 49-11 82 3 32 11 45 8 71-2 23-17 38-36 38s-34-14-37-37c-3-27 5-40 5-72 0-34-13-51-15-82-2-36 17-63 46-63Z"/>
+            <path class="tira" d="M84 134c28-24 80-26 108-4l-4 30c-30-16-70-14-98 4Z"/>
+            <path class="tira" d="M92 254c28 16 66 16 95-2l3 24c-30 18-70 20-99 4Z"/>
+            <path class="tira fina" d="M128 148l12 112M152 147l-10 113"/>
+          </g>
+          <g transform="translate(420 0) scale(-1 1)"><g transform="rotate(-14 140 190)">
+            <path class="sola" d="M140 48c36 0 56 33 52 76-3 32-14 49-11 81 3 33 11 45 8 72-3 30-22 49-48 49s-46-18-49-48c-3-28 5-41 5-73 0-33-13-50-15-82-3-43 20-75 58-75Z"/>
+            <path class="costura" d="M140 60c29 0 43 28 40 63-3 31-14 49-11 82 3 32 11 45 8 71-2 23-17 38-36 38s-34-14-37-37c-3-27 5-40 5-72 0-34-13-51-15-82-2-36 17-63 46-63Z"/>
+            <path class="tira" d="M84 134c28-24 80-26 108-4l-4 30c-30-16-70-14-98 4Z"/>
+            <path class="tira" d="M92 254c28 16 66 16 95-2l3 24c-30 18-70 20-99 4Z"/>
+            <path class="tira fina" d="M128 148l12 112M152 147l-10 113"/>
+          </g></g>
+        </svg>
+      </section>
+
+      <section class="bloco espaco"><h2>Quase teve outro nome</h2><ul class="quase"><li><h3>Córrego do Esgoto</h3><p>Como a região era chamada antes de 1940.</p></li><li><h3>Florentinópolis</h3><p>Em homenagem a Manoel Florentino, que doou o terreno.</p></li><li><h3>Bom Jesus do Novo Cruzeiro</h3><p>O preferido do próprio Manoel Florentino.</p></li><li><h3>Agenópolis</h3><p>Em homenagem a Agenor, o primeiro escrivão.</p></li></ul></section>
+
+      <section class="bloco"><h2>De povoado a município</h2><ol class="tempo"><li><p class="ano">Antes de 1800</p><h3>A terra já tinha dono</h3><p>Muitos povos indígenas viviam ao longo do Rio Doce. Quem chegou depois chamou todos de “botocudos”, um apelido pejorativo, por causa dos discos de madeira que usavam nos lábios e nas orelhas. A ocupação foi violenta e destruiu boa parte desses povos. Descendentes deles, como os Krenak, seguem em Minas Gerais.</p></li><li><p class="ano">1926</p><h3>Chegam as primeiras famílias</h3><p>Por volta desse ano, Manoel Florentino Lopes se instala aqui com a família. Depois vem Gabriel Lopes. Apesar do sobrenome, os dois não eram parentes. São lembrados como os fundadores do povoado.</p></li><li><p class="ano">1930</p><h3>O ano da febre</h3><p>As enchentes do Rio Doce e do Rio Traíra trazem a malária, que mata muita gente. Os mais antigos diziam que, naquele tempo, dava febre até nas árvores.</p></li><li class="forte"><p class="ano">1940</p><h3>A estrada muda tudo</h3><p>A abertura da Rio-Bahia, hoje BR-116, traz engenheiros, operários e barracas. O lugar fica conhecido como Acampamento do Precata. Surgem as primeiras casas de comércio.</p></li><li><p class="ano">1943</p><h3>Um terreno para a cidade</h3><p>As barracas vão embora. Manoel Florentino Lopes doa o terreno onde Alpercata seria construída.</p></li><li><p class="ano">1944</p><h3>O primeiro casamento</h3><p>Em 6 de julho, o padre João Pina do Amaral casa José Bento da Silva e Conceição Ribeiro de Souza Silva.</p></li><li><p class="ano">1948</p><h3>Nasce o distrito</h3><p>A Lei Estadual nº 336 cria o distrito de Alpercata, ainda parte de Governador Valadares.</p></li><li><p class="ano">1950</p><h3>A cidade ganha cartório</h3><p>Em 12 de setembro, o cartório é instalado. Agenor Vieira de Andrade é o primeiro escrivão, e Arnaldo Rodrigues de Andrade, o primeiro juiz de paz.</p></li><li class="forte"><p class="ano">1962</p><h3>A emancipação</h3><p>Em 30 de dezembro, a Lei Estadual nº 2.764 separa Alpercata de Governador Valadares. O distrito vira município.</p></li><li class="forte"><p class="ano">1963</p><h3>Alpercata começa a se governar</h3><p>O município é instalado em 1º de março, dia em que a cidade faz aniversário. José Sales assume como intendente. Em 30 de agosto, Arnóbio Vieira de Andrade toma posse como o primeiro prefeito eleito.</p></li></ol></section>
+
+      <section class="bloco camara-historia">
+        <div><h2>E a Câmara?</h2><p>Ela nasce com o município. Até a emancipação, as leis que valiam aqui eram votadas em Governador Valadares. Desde então, quem decide são vereadores eleitos pelos próprios alpercatenses.</p>
+        <p>Hoje são nove, reunidos no Plenário Dina Ribeiro Marins, no Centro.</p>
+        <p class="saidas"><a href="vereadores.html">Conhecer os vereadores</a><a href="estrutura.html">Ver como a Câmara funciona</a><a href="leis.html">Pesquisar as leis</a></p></div>
+        <ul class="fatos"><li><b>9</b>vereadores no Plenário</li><li><b>3</b>comissões permanentes</li><li><b>2007</b>ano do Regimento Interno em uso</li></ul>
+      </section>
+
+      <section class="bloco"><h2>Seu sobrenome está aqui?</h2><p>Em cerca de vinte anos, o município ficou todo habitado. Estas são algumas das famílias lembradas.</p>
+        <div class="familias">
+          <section><h3>Da Zona da Mata</h3><p>De Astolfo Dutra, Guidoval, Mercês, Rio Pomba, Rodeiro, Ubá e Visconde do Rio Branco.</p><ul><li>Alves Ferreira</li><li>Alves Pereira</li><li>Belmiro</li><li>Bento</li><li>Marcolino</li><li>Martins</li><li>Pereira</li></ul></section>
+          <section><h3>De origem italiana</h3><p>Os pais e avós tinham vindo da Itália para a Zona da Mata e o Espírito Santo.</p><ul><li>Amadeu</li><li>Capuci</li><li>Contin</li><li>Corbelle</li><li>Fanni</li><li>Lombardi</li><li>Montinni</li><li>Moretto</li><li>Nalon</li><li>Reniere</li><li>Tolomeu</li><li>Zanella</li><li>Zoócoli</li></ul></section>
+          <section><h3>Da região de Guanhães</h3><p>Vieram em menor número.</p><ul><li>Lucas</li><li>Matilde</li></ul></section>
+        </div></section>
+
+      <section class="bloco"><h2>Terra de quiabo</h2><div class="terra"><p>Alpercata fica no Leste de Minas, à margem direita do Rio Doce e ao lado da BR-116. A floresta que cobria estas baixadas foi derrubada em cerca de três décadas.</p><p>No começo, a lavoura era de milho, arroz, feijão e fumo. Depois vieram as hortaliças, e uma delas virou símbolo da cidade: o quiabo, que tem até festa própria, o Festival do Quiabo, em maio.</p></div></section>
+
+      <p class="garantia">Texto escrito a partir de dados do IBGE e do histórico do município publicado pela Câmara. Tem uma foto antiga ou uma correção? <a href="contato.html">Fale com a gente</a>.</p>
+    </div>
+  </main>
+  <svg class="morros-rodape" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="m1" d="M0 62C150 20 300 14 470 46S760 96 930 52s330-44 510 2V120H0Z"/>
+    <path class="m2" d="M0 96c180-30 330-34 520-12s330 14 500-12 280-18 420 6V120H0Z"/>
+  </svg>
+  <footer class="rodape escuro">
+    <div class="miolo">
+      <div class="id">
+        <img src="imagens/brasao/brasao.webp" alt="" width="392" height="407" loading="lazy">
+        <p><b>Câmara Municipal de Alpercata</b><br>Rua Cristiano Flores, 90, Centro<br>CEP 35138-000, Alpercata, MG<br>CNPJ 01.600.331/0001-25<br>(33) 3402-0100<br>Segunda a sexta<span class="turnos"><span><b>Manhã</b> 8h às 11h</span><span><b>Tarde</b> 13h às 17h</span></span></p>
+      </div>
+      <div><h2>Transparência</h2><ul><li><a href="transparencia.html" data-portal>Portal da Transparência</a></li><li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li><li><a href="diario-oficial.html">Diário Oficial</a></li><li><a href="dados-abertos.html">Dados abertos</a></li><li><a href="privacidade.html">Privacidade e LGPD</a></li></ul></div>
+      <div><h2>Cidadão</h2><ul><li><a href="agenda.html">Agenda</a></li><li><a href="sic.html">Acesso à Informação</a></li><li><a href="ouvidoria.html">Ouvidoria</a></li><li><a href="carta-de-servicos.html">Carta de Serviços</a></li><li><a href="mapa-do-site.html">Mapa do site</a></li></ul></div>
+      <div><h2>Redes sociais</h2><ul><li><a class="com-icone" href="https://www.instagram.com/camaradealpercata/"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.01"/></svg>Instagram</a></li><li><a class="com-icone" href="https://www.youtube.com/channel/UCv_xw40Io1p6D7uEZSzVf6A"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="5.500" width="19" height="13" rx="4"/><path d="m10.500 9.500 4 2.500-4 2.500Z" fill="currentColor"/></svg>YouTube</a></li></ul></div>
+      <p class="fim">Versão de demonstração. O site oficial é <a class="oficial" href="https://camaraalpercata.mg.gov.br">camaraalpercata.mg.gov.br</a>. <a class="area" href="painel/index.html">Área da secretaria</a></p>
+    </div>
+  </footer>
+</body>
+</html>
