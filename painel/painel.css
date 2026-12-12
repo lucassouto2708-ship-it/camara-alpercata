@@ -57,3 +57,4 @@ h1 { font-size: 1.625rem; font-weight: 720; font-stretch: 112%; }
   .linhas button { grid-template-columns: minmax(0, 1fr) auto; } .linhas time { display: none; }
   .campos { grid-template-columns: minmax(0, 1fr); }
 }
+.anexo input[type="file"] { max-inline-size: 100%; min-inline-size: 0; }
