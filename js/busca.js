@@ -2,8 +2,8 @@ import * as d from './dados.js';
 const { esc, url, data, raizes } = d;
 const $ = id => document.getElementById(id);
 const semAcento = t => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-const TIPOS = { '': 'Tudo', paginas: 'Páginas', leis: 'Leis', proposicoes: 'Proposições', vereadores: 'Vereadores', noticias: 'Notícias', perguntas: 'Perguntas' };
-const ROTULO = { paginas: 'Página do site', leis: 'Lei', proposicoes: 'Proposição', vereadores: 'Vereador', noticias: 'Notícia', perguntas: 'Pergunta frequente' };
+const TIPOS = { '': 'Tudo', paginas: 'Páginas', leis: 'Leis', proposicoes: 'Proposições', vereadores: 'Vereadores', noticias: 'Notícias', regimento: 'Regimento', perguntas: 'Perguntas' };
+const ROTULO = { paginas: 'Página do site', leis: 'Lei', proposicoes: 'Proposição', vereadores: 'Vereador', noticias: 'Notícia', regimento: 'Regimento Interno', perguntas: 'Pergunta frequente' };
 
 const est = {};
 function lerEndereco() {
@@ -14,14 +14,15 @@ function lerEndereco() {
 let itens = [];
 
 async function carregar() {
-  const [leis, props, vers, nots, pergs, pags] = await Promise.all([d.leis(), d.proposicoes(), d.vereadores(), d.noticias(), d.perguntas(), d.paginas()]);
+  const [leis, props, vers, nots, pergs, pags, reg] = await Promise.all([d.leis(), d.proposicoes(), d.vereadores(), d.noticias(), d.perguntas(), d.paginas(), d.regimento()]);
   itens = [
     ...pags.map(p => ({ tipo: 'paginas', titulo: p.titulo, texto: p.descricao, termos: p.termos, link: p.arquivo })),
     ...leis.map(l => ({ tipo: 'leis', titulo: `${l.tipo} nº ${l.numero}`, texto: l.ementa, data: l.data, autor: l.autoria, link: l.pdf || l.origem })),
     ...props.map(p => ({ tipo: 'proposicoes', titulo: `${p.tipo} nº ${p.numero}`, texto: p.ementa, data: p.data, autor: p.autores, extra: p.resultado || p.fase, link: p.pdf || p.origem })),
     ...vers.map(v => ({ tipo: 'vereadores', titulo: v.nome, texto: [v.partido, v.cargoMesa, v.nomePopular && `conhecido como ${v.nomePopular}`].filter(Boolean).join(', '), foto: v.foto, link: `vereador-${v.slug}.html` })),
     ...nots.map(n => ({ tipo: 'noticias', titulo: n.titulo, texto: n.resumo, data: n.data, link: n.origem })),
-    ...pergs.map(p => ({ tipo: 'perguntas', titulo: p.pergunta, texto: p.resposta })),
+    ...pergs.map(p => ({ tipo: 'perguntas', titulo: p.pergunta, texto: [p.destaque, p.resposta, ...p.passos.map(x => x.join(': '))].filter(Boolean).join(' ') })),
+    ...reg.map(a => ({ tipo: 'regimento', titulo: `Art. ${a.art}${a.art < 10 ? 'º' : ''} do Regimento Interno`, texto: a.texto.join(' '), link: `regimento.html#art-${a.art}` })),
   ];
   for (const i of itens) {
     i.bTitulo = raizes(i.titulo);

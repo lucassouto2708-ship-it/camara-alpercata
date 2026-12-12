@@ -12,6 +12,8 @@ const SECOES = {
     campos: [['titulo', 'Compromisso', 'texto', O], ['tipo', 'Tipo', 'lista', O, ['Sessão', 'Comissão', 'Audiência pública', 'Evento']], ['data', 'Data', 'data', O], ['hora', 'Hora', 'hora'], ['local', 'Local', 'texto'], ['descricao', 'Descrição', 'longo']] },
   videos: { nome: 'Vídeos', um: 'vídeo', titulo: d => d.titulo, site: 'videos.html',
     campos: [['titulo', 'Título', 'texto', O], ['data', 'Data', 'data', O], ['link', 'Endereço do vídeo no YouTube', 'endereco', O]] },
+  diario: { nome: 'Diário Oficial', um: 'edição', f: true, titulo: d => `Edição nº ${d.edicao}`, sub: d => d.titulo, site: 'diario-oficial.html',
+    campos: [['edicao', 'Número da edição', 'texto', O], ['data', 'Data', 'data', O], ['titulo', 'O que foi publicado', 'texto', O], ['resumo', 'Resumo', 'longo', O], ['pdf', 'Edição em PDF', 'arquivo', O]] },
   proposicoes: { nome: 'Proposições', um: 'proposição', f: true, titulo: d => `${d.tipo} nº ${d.numero}`, sub: d => d.ementa, site: 'proposicoes.html',
     campos: [['tipo', 'Tipo', 'lista', O, ['Projeto de Lei', 'Projeto de Lei Complementar', 'Projeto de Resolução', 'Projeto de Decreto Legislativo', 'Indicação', 'Requerimento', 'Moção']], ['numero', 'Número', 'texto', O], ['data', 'Data', 'data', O], ['ementa', 'Do que trata', 'longo', O], ['autores', 'Autor', 'autor', O],
       ['fase', 'Situação', 'lista', O, ['Protocolado', 'Nas comissões', 'Aguardando Apreciação Plenária', 'Aprovado', 'Rejeitado', 'Publicado']], ['pdf', 'Documento', 'arquivo']] },

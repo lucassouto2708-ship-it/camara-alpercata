@@ -1,0 +1,46 @@
+[
+ {
+  "edicao": "03/2026",
+  "data": "2026-11-09",
+  "titulo": "Dispensa de Licitação nº 03/2026",
+  "resumo": "Locação de sistemas integrados, com conversão, implantação e treinamento.",
+  "valor": "R$ 16.800,00",
+  "prazo": "10/11/2026, 8h, a 13/11/2026, 9h",
+  "pdf": "dados/diario/2026-03.pdf",
+  "paginas": 66,
+  "tamanho": "0,9 MB"
+ },
+ {
+  "edicao": "02/2026",
+  "data": "2026-02-27",
+  "titulo": "Dispensa de Licitação nº 02/2026",
+  "resumo": "Treinamento e organização do registro do patrimônio público.",
+  "valor": "R$ 25.000,00",
+  "prazo": "28/02/2026, 8h, a 05/03/2026, 8h",
+  "pdf": "dados/diario/2026-02.pdf",
+  "paginas": 27,
+  "tamanho": "0,6 MB"
+ },
+ {
+  "edicao": "01/2026",
+  "data": "2026-02-02",
+  "titulo": "Dispensa de Licitação nº 01/2026",
+  "resumo": "Apoio administrativo, com consultoria em compras, licitações e contratos.",
+  "valor": "R$ 64.900,00",
+  "prazo": "03/02/2026, 8h, a 05/02/2026, 8h",
+  "pdf": "dados/diario/2026-01.pdf",
+  "paginas": 26,
+  "tamanho": "0,5 MB"
+ },
+ {
+  "edicao": "01/2025",
+  "data": "2025-02-11",
+  "titulo": "Dispensa de Licitação nº 01/2025",
+  "resumo": "Sistema de processo legislativo, votação eletrônica e portal na internet.",
+  "valor": null,
+  "prazo": "11/02/2025, 8h, a 14/02/2025, 8h",
+  "pdf": "dados/diario/2025-01.pdf",
+  "paginas": 1,
+  "tamanho": "0,1 MB"
+ }
+]

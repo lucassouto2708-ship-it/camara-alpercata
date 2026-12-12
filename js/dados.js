@@ -33,6 +33,7 @@ export const BASE = {
   // Os exemplos da agenda guardam "daqui a N dias", para a demonstração sempre ter o que mostrar
   agenda: async () => (await ler('agenda')).map(({ emDias, ...a }) => emDias ? { ...a, data: diaUtil(emDias) } : a),
   videos: () => ler('videos'),
+  diario: () => ler('diario'),
   sessoes: () => ler('sessoes'),
   atas: () => ler('atas'),
   votacoes: async () => (await ler('votacoes')).map(v => ({ ...v, documento: v.documento.replace(' Nº ', ' nº '), autoria: nomeProprio(v.autoria), data: dataDaSessao(v.sessao) })),
@@ -53,6 +54,9 @@ function corpo({ resumo, texto }) {
   const partes = !texto ? [resumo] : junto(texto) === junto(resumo) ? [texto] : [resumo, texto];
   return partes.join('\n').split(/\n+/);
 }
+export const diario = () => doBanco('diario');
+export const textoDoDiario = () => ler('diario-texto');
+export const regimento = async () => (await ler('regimento')).filter(x => x.art);
 export const agenda = () => doBanco('agenda');
 // Aceita qualquer endereço do YouTube: youtu.be/…, watch?v=…, shorts/…, live/…, embed/…
 export const idYoutube = u => String(u ?? '').match(/^https:\/\/(?:www\.|m\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|live\/|embed\/))([\w-]{11})(?![\w-])/)?.[1] ?? null;

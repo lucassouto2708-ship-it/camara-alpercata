@@ -51,7 +51,7 @@
             <ul class="sub" id="sub-0">
               <li><a href="estrutura.html">Estrutura organizacional</a></li>
               <li><a href="comissoes.html">Comissões</a></li>
-              <li><a href="https://camaraalpercata.mg.gov.br/legislacoes?remissao=2&amp;ver_todos=1">Regimento Interno</a></li>
+              <li><a href="regimento.html">Regimento Interno</a></li>
             </ul>
           </li>
           <li>
@@ -77,7 +77,7 @@
             <ul class="sub" id="sub-3">
               <li><a href="transparencia.html">Portal da Transparência</a></li>
               <li><a href="transparencia.html">O que é publicado</a></li>
-              <li><a href="https://camaraalpercata.mg.gov.br/diario-oficial">Diário Oficial</a></li>
+              <li><a href="diario-oficial.html">Diário Oficial</a></li>
               <li><a href="dados-abertos.html" aria-current="page">Dados abertos</a></li>
               <li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li>
             </ul>
@@ -115,15 +115,15 @@
       </div>
     </div>
     <div class="miolo corpo">
-      <div class="texto">
-      <h2>Arquivos</h2><p>Formato JSON, com acentuação em UTF-8.</p><ul class="links"><li><a href="dados/vereadores.json" download>Vereadores</a> <span class="nota">dados/vereadores.json</span></li><li><a href="dados/mesa-diretora.json" download>Mesa Diretora</a> <span class="nota">dados/mesa-diretora.json</span></li><li><a href="dados/comissoes.json" download>Comissões</a> <span class="nota">dados/comissoes.json</span></li><li><a href="dados/sessoes.json" download>Sessões e presença</a> <span class="nota">dados/sessoes.json</span></li><li><a href="dados/atas.json" download>Atas</a> <span class="nota">dados/atas.json</span></li><li><a href="dados/votacoes.json" download>Votações</a> <span class="nota">dados/votacoes.json</span></li><li><a href="dados/proposicoes.amostra.json" download>Proposições (amostra)</a> <span class="nota">dados/proposicoes.amostra.json</span></li><li><a href="dados/legislacoes.amostra.json" download>Leis (amostra)</a> <span class="nota">dados/legislacoes.amostra.json</span></li></ul>
-      <p>Cada consulta da <a href="legislativo.html">Atividade Legislativa</a> também baixa em planilha CSV ou em JSON, já com os filtros que você escolheu.</p>
-      <h2>Regras de uso</h2><ul class="pontos-texto"><li>O uso é livre, inclusive comercial, e não exige cadastro.</li><li>Cite a fonte: Câmara Municipal de Alpercata, com a data em que baixou.</li><li>Não altere os dados apresentando o resultado como oficial.</li><li>Datas seguem o padrão ano-mês-dia, e valores usam ponto como separador decimal.</li></ul>
-      <h2>Acesso por programa</h2><p>Os endereços são fixos e aceitam leitura automática. Exemplo em Python:</p>
+      <div class="texto grade-texto">
+      <section><h2>Arquivos</h2><p>Formato JSON, com acentuação em UTF-8.</p><ul class="links"><li><a href="dados/vereadores.json" download>Vereadores</a> <span class="nota">dados/vereadores.json</span></li><li><a href="dados/mesa-diretora.json" download>Mesa Diretora</a> <span class="nota">dados/mesa-diretora.json</span></li><li><a href="dados/comissoes.json" download>Comissões</a> <span class="nota">dados/comissoes.json</span></li><li><a href="dados/sessoes.json" download>Sessões e presença</a> <span class="nota">dados/sessoes.json</span></li><li><a href="dados/atas.json" download>Atas</a> <span class="nota">dados/atas.json</span></li><li><a href="dados/votacoes.json" download>Votações</a> <span class="nota">dados/votacoes.json</span></li><li><a href="dados/proposicoes.amostra.json" download>Proposições (amostra)</a> <span class="nota">dados/proposicoes.amostra.json</span></li><li><a href="dados/legislacoes.amostra.json" download>Leis (amostra)</a> <span class="nota">dados/legislacoes.amostra.json</span></li></ul>
+      <p>Cada consulta da <a href="legislativo.html">Atividade Legislativa</a> também baixa em planilha CSV ou em JSON, já com os filtros que você escolheu.</p></section>
+      <section><h2>Regras de uso</h2><ul class="pontos-texto"><li>O uso é livre, inclusive comercial, e não exige cadastro.</li><li>Cite a fonte: Câmara Municipal de Alpercata, com a data em que baixou.</li><li>Não altere os dados apresentando o resultado como oficial.</li><li>Datas seguem o padrão ano-mês-dia, e valores usam ponto como separador decimal.</li></ul></section>
+      <section class="todo"><h2>Acesso por programa</h2><p>Os endereços são fixos e aceitam leitura automática. Exemplo em Python:</p>
       <pre><code>import json, urllib.request
 url = "https://ENDERECO-DO-SITE/dados/vereadores.json"
 for v in json.load(urllib.request.urlopen(url)):
-    print(v["nome"], v["partido"])</code></pre>
+    print(v["nome"], v["partido"])</code></pre></section>
       </div>
     </div>
   </main>
@@ -137,7 +137,7 @@ for v in json.load(urllib.request.urlopen(url)):
         <img src="imagens/brasao/brasao.webp" alt="" width="392" height="407" loading="lazy">
         <p><b>Câmara Municipal de Alpercata</b><br>Rua Cristiano Flores, 90, Centro<br>CEP 35138-000, Alpercata, MG<br>CNPJ 01.600.331/0001-25<br>(33) 3402-0100<br>Segunda a sexta, 8h às 11h e 13h às 17h</p>
       </div>
-      <div><h2>Transparência</h2><ul><li><a href="transparencia.html" data-portal>Portal da Transparência</a></li><li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li><li><a href="dados-abertos.html">Dados abertos</a></li><li><a href="privacidade.html">Privacidade e LGPD</a></li></ul></div>
+      <div><h2>Transparência</h2><ul><li><a href="transparencia.html" data-portal>Portal da Transparência</a></li><li><a href="https://radardatransparencia.atricon.org.br/">Radar da Transparência Pública</a></li><li><a href="diario-oficial.html">Diário Oficial</a></li><li><a href="dados-abertos.html">Dados abertos</a></li><li><a href="privacidade.html">Privacidade e LGPD</a></li></ul></div>
       <div><h2>Cidadão</h2><ul><li><a href="agenda.html">Agenda</a></li><li><a href="sic.html">Acesso à Informação</a></li><li><a href="ouvidoria.html">Ouvidoria</a></li><li><a href="carta-de-servicos.html">Carta de Serviços</a></li><li><a href="mapa-do-site.html">Mapa do site</a></li></ul></div>
       <div><h2>Redes sociais</h2><ul><li><a class="com-icone" href="https://www.instagram.com/camaradealpercata/"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.01"/></svg>Instagram</a></li><li><a class="com-icone" href="https://www.youtube.com/channel/UCv_xw40Io1p6D7uEZSzVf6A"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="5.500" width="19" height="13" rx="4"/><path d="m10.500 9.500 4 2.500-4 2.500Z" fill="currentColor"/></svg>YouTube</a></li><li><a class="com-icone" href="https://www.facebook.com/camaradealpercata"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-3.500H14V7.500c0-1 .5-1.500 1.500-1.500h2V3H15c-3 0-4.500 1.500-4.500 4.500v2H8V13h2.500v8Z"/></svg>Facebook</a></li></ul></div>
       <p class="fim">Versão de demonstração. O site oficial é <a class="oficial" href="https://camaraalpercata.mg.gov.br">camaraalpercata.mg.gov.br</a>. <a class="area" href="painel/index.html">Área da secretaria</a></p>

@@ -1,7 +1,9 @@
 import { noticias, esc, data } from './dados.js';
 const alvo = document.getElementById('noticia');
 try {
-  const n = (await noticias()).find(x => [x.slug, x.id].includes(new URLSearchParams(location.search).get('n')));
+  const todas = await noticias();
+  const n = todas.find(x => [x.slug, x.id].includes(new URLSearchParams(location.search).get('n')));
+  document.getElementById('outras').innerHTML = todas.filter(x => x !== n).slice(0, 5).map(x => `<li><a href="${esc(x.origem)}"><img src="${esc(x.miniatura)}" alt="" loading="lazy"><span><time datetime="${esc(x.data)}">${data(x.data)}</time><b>${esc(x.titulo)}</b></span></a></li>`).join('');
   if (!n) alvo.innerHTML = '<p>Esta notícia não existe ou saiu do ar. <a href="noticias.html">Ver todas as notícias</a></p>';
   else {
     document.title = `${n.titulo} | Câmara Municipal de Alpercata`;

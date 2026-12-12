@@ -111,8 +111,8 @@ if (!('closedBy' in HTMLDialogElement.prototype)) {
 }
 
 bloco('perguntas', async () => {
-  const quais = ['Como solicitar acesso', 'A população pode acompanhar', 'Como entrar em contato com um vereador', 'Qual é a diferença entre projeto', 'O que são as comissões'];
+  const quais = ['A população pode acompanhar', 'Posso falar', 'Como solicitar acesso', 'Quantos votos', 'Como entrar em contato com um vereador'];
   const fs = await d.perguntas();
   $('perguntas').innerHTML = quais.map(q => fs.find(f => f.pergunta.startsWith(q))).filter(Boolean)
-    .map(f => `<li><details name="faq"><summary>${esc(f.pergunta)}</summary><p>${esc(f.resposta)}</p></details></li>`).join('');
+    .map(f => `<li><details name="faq"><summary>${esc(f.pergunta)}</summary><p><b>${esc(f.destaque)}</b> ${esc(f.resposta || f.passos.map(p => `${p[0]}: ${p[1]}`).join(' '))}</p></details></li>`).join('');
 });

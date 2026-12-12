@@ -1,167 +1,502 @@
 [
-  {
-    "categoria": "Atendimento ao Cidadão",
-    "pergunta": "Como o cidadão pode participar das atividades da Câmara Municipal?",
-    "resposta": "A participação pode ocorrer por meio do acompanhamento das sessões, audiências públicas, consultas, utilização da Ouvidoria e de outros mecanismos disponibilizados pelo Poder Legislativo, conforme a legislação e os procedimentos adotados pelo órgão."
-  },
-  {
-    "categoria": "Atendimento ao Cidadão",
-    "pergunta": "Como acompanhar uma solicitação encaminhada à Câmara Municipal?",
-    "resposta": "O acompanhamento pode ser realizado pelos canais oficiais disponibilizados pelo órgão, utilizando o número de protocolo ou outra forma de identificação fornecida no momento do atendimento, quando aplicável."
-  },
-  {
-    "categoria": "Atendimento ao Cidadão",
-    "pergunta": "Como solicitar acesso a informações públicas da Câmara Municipal?",
-    "resposta": "O pedido de acesso à informação pode ser apresentado por meio do Serviço de Informação ao Cidadão, de sistema eletrônico ou de outro canal oficial disponibilizado pelo órgão, conforme a Lei de Acesso à Informação."
-  },
-  {
-    "categoria": "Atendimento ao Cidadão",
-    "pergunta": "Como apresentar uma solicitação, sugestão, reclamação, elogio ou denúncia?",
-    "resposta": "O cidadão pode utilizar a Ouvidoria ou os demais canais oficiais de atendimento disponibilizados pela Câmara Municipal, conforme a natureza da manifestação e os procedimentos adotados pelo órgão."
-  },
-  {
-    "categoria": "Atendimento ao Cidadão",
-    "pergunta": "Como entrar em contato com um vereador?",
-    "resposta": "As informações de contato dos vereadores podem ser consultadas nos canais oficiais disponibilizados pela Câmara Municipal, conforme os dados publicados pelo órgão."
-  },
-  {
-    "categoria": "Atendimento ao Cidadão",
-    "pergunta": "Como entrar em contato com a Câmara Municipal?",
-    "resposta": "Os canais de atendimento, endereços, telefones, horários e demais formas de contato podem ser consultados nos meios oficiais disponibilizados pela Câmara Municipal."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Como consultar leis e outras normas municipais?",
-    "resposta": "As leis e demais normas municipais podem ser consultadas nos canais oficiais disponibilizados pelo município ou pelo Poder Legislativo, conforme a forma de organização e publicação adotada pelo órgão responsável."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Como a Câmara Municipal fiscaliza o Poder Executivo?",
-    "resposta": "A fiscalização pode ocorrer por meio da análise de contas, pedidos de informação, requerimentos, comissões, acompanhamento da execução orçamentária e utilização de outros instrumentos previstos na legislação."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "O que é a Mesa Diretora?",
-    "resposta": "A Mesa Diretora é o órgão responsável pela direção dos trabalhos legislativos e administrativos da Câmara Municipal, conforme sua composição, mandato e atribuições definidos nas normas aplicáveis."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "O que é quórum de votação?",
-    "resposta": "Quórum é o número mínimo de vereadores necessário para a abertura de uma reunião, realização de uma deliberação ou aprovação de determinada matéria, conforme o tipo de proposição e as regras aplicáveis."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Como funciona a votação das proposições?",
-    "resposta": "As proposições são votadas de acordo com as regras de tramitação, discussão, quórum e votação previstas na legislação aplicável, na Lei Orgânica Municipal e no Regimento Interno da Câmara Municipal."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Como funciona a tramitação de uma proposição?",
-    "resposta": "A tramitação de uma proposição pode envolver protocolo, leitura, distribuição às comissões, emissão de pareceres, discussão, votação e outras etapas previstas na legislação e nas normas internas da Câmara Municipal."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Qual é a diferença entre projeto de lei, requerimento e indicação?",
-    "resposta": "O projeto de lei busca criar, alterar ou revogar uma norma. O requerimento é utilizado para solicitar informações, providências ou manifestações, conforme as regras internas. A indicação geralmente apresenta uma sugestão ao Poder Executivo ou a outro órgão competente."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "O que é um parecer legislativo?",
-    "resposta": "O parecer é uma manifestação elaborada durante a análise de uma matéria legislativa. Ele pode abordar aspectos jurídicos, técnicos, financeiros, orçamentários ou relacionados ao mérito da proposição, conforme a competência da comissão ou do responsável por sua elaboração."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "O que são as comissões da Câmara Municipal?",
-    "resposta": "As comissões são órgãos formados por vereadores para analisar matérias, realizar estudos, acompanhar temas específicos e emitir pareceres, conforme as competências estabelecidas pelo Regimento Interno e pela legislação aplicável."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "O que é a Ordem do Dia?",
-    "resposta": "A Ordem do Dia é a parte da sessão destinada à apreciação das matérias incluídas na pauta, observadas as regras estabelecidas pelo Regimento Interno e pelas demais normas aplicáveis."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Como saber quais matérias serão discutidas ou votadas?",
-    "resposta": "As matérias previstas para discussão ou votação podem ser divulgadas por meio da pauta, da Ordem do Dia ou de outros documentos disponibilizados nos canais oficiais da Câmara Municipal."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Como acompanhar os projetos de lei e outras proposições?",
-    "resposta": "As informações sobre projetos de lei e demais proposições podem ser consultadas nos canais oficiais disponibilizados pela Câmara Municipal, conforme a estrutura de divulgação e os procedimentos adotados pelo órgão."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "O que é um projeto de lei?",
-    "resposta": "Projeto de lei é uma proposição destinada à criação, alteração ou revogação de normas. Sua tramitação observa as etapas, competências e regras estabelecidas pela legislação aplicável e pelas normas internas da Câmara Municipal."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "A população pode acompanhar as sessões da Câmara Municipal?",
-    "resposta": "As sessões legislativas são públicas, observadas as regras de acesso, segurança, capacidade do local e demais procedimentos adotados pela Câmara Municipal. Quando houver transmissão, ela poderá ser acompanhada pelos canais oficiais disponibilizados pelo órgão."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Quando são realizadas as sessões da Câmara Municipal?",
-    "resposta": "As sessões são realizadas de acordo com o calendário, os horários e as regras definidos pela Câmara Municipal. As informações podem ser consultadas nos canais oficiais disponibilizados pelo órgão."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "O que é uma sessão plenária?",
-    "resposta": "A sessão plenária é uma reunião dos vereadores destinada à realização das atividades legislativas, como apresentação, discussão e votação de proposições, pronunciamentos e demais atos previstos nas normas internas da Câmara Municipal."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Qual é a função de um vereador?",
-    "resposta": "O vereador representa a população no Poder Legislativo Municipal, participa da elaboração e análise de proposições, fiscaliza os atos da administração pública e exerce outras atribuições previstas na legislação e nas normas internas da Câmara Municipal."
-  },
-  {
-    "categoria": "Atividades da Câmara Municipal",
-    "pergunta": "Qual é a função da Câmara Municipal?",
-    "resposta": "A Câmara Municipal exerce as funções legislativa, fiscalizadora, administrativa e de representação da sociedade, conforme as competências estabelecidas pela Constituição Federal, pela Lei Orgânica Municipal, pelo Regimento Interno e pelas demais normas aplicáveis."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "Além do Governo Federal, todos os Estados e Municípios são obrigados a desenvolver o Portal da Transparência?",
-    "resposta": "Conforme definido pela LC 131, todos os entes possuem obrigação em liberar ao pleno conhecimento e acompanhamento da sociedade, em tempo real, informações sobre a execução orçamentária e financeira, em meios eletrônicos de acesso público. Essas informações precisam estar disponíveis na rede mundial de computadores, não necessariamente em um Portal da Transparência, contudo, considerando as boas práticas, é desejável concentrar as informações em um só local."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "Quem pode acessar os dados do Portal da Transparência?",
-    "resposta": "Todo cidadão pode consultar os dados do Portal da Transparência. O acesso às informações é livre, independe de senhas ou autorizações, bastando que o interessado possua conexão com a internet."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "Qual a diferença entre valor empenhado, valor liquidado e valor pago?",
-    "resposta": "Valor empenhado é o valor que a entidade reservou para efetuar um pagamento planejado. O empenho ocorre, por exemplo, após a assinatura de um contrato para prestação de serviço. Neste caso, quando o serviço for executado, o valor é liquidado e, quando o prestador do serviço de fato receber o valor, ele é considerado valor pago."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "Quais os instrumentos normativos disciplinam a transparência no Brasil e no Município?",
-    "resposta": "Lei Federal nº 12.527/11 - \"Regula o acesso a informações previsto no inciso XXXIII do art. 5º , no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal; altera a Lei nº 8.112, de 11 de dezembro de 1990; revoga a Lei nº 11.111, de 5 de maio de 2005, e dispositivos da Lei nº 8.159, de 8 de janeiro de 1991; e dá outras providências\".\nDecreto Municipal nº 125/2017 - Regulamenta a Lei nº. 12.527, de 18 de novembro de 2011, que dispõe sobre o acesso a informações previsto no inciso XXXIII do caput do art. 5o , no inciso II do § 3o do art. 37 e no § 2o do art. 216 da Constituição."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "Quais órgãos são obrigados a divulgar informações no portal da transparência?",
-    "resposta": "Os órgãos e entidades da Administração Direta e Indireta (Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista)."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "Quais as penalidades para Estados e Municípios que não cumprirem a Lei Complementar nº 131/2009?",
-    "resposta": "Conforme disposto na LC 131, o ente que não disponibilizar as informações no prazo estabelecido fica impedido de receber transferências voluntárias."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "O que é o Portal da Transparência?",
-    "resposta": "O Portal da Transparência é uma iniciativa para divulgar dados e informações da Gestão Governamental, possibilitando que a Sociedade participe, acompanhem e fiscalizem a aplicação dos recursos públicos. O objetivo é dar maior transparência aos atos administrativos e contribuir para o aumento do Controle Social e da Transparência, da gestão democrática na Administração Pública e do Combate à Corrupção."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "O que é considerado \"tempo real\", para fins da LC 131?",
-    "resposta": "Conforme definido pelo Decreto nº 7.185/2010, a liberação em tempo real se refere à disponibilização das informações, em meio eletrônico que possibilite amplo acesso público, até o primeiro dia útil subsequente à data do registro contábil no respectivo sistema, sem prejuízo do desempenho e da preservação das rotinas de segurança operacional necessários ao seu pleno funcionamento."
-  },
-  {
-    "categoria": "Transparência Pública",
-    "pergunta": "O que é a LC 131?",
-    "resposta": "A Lei Complementar 131, de 27 de maio de 2009, alterou a redação da Lei de Responsabilidade Fiscal no que se refere à transparência da gestão fiscal, inovando ao determinar a disponibilização, em tempo real, de informações pormenorizadas sobre a execução orçamentária e financeira da União, dos Estados, do Distrito Federal e dos Municípios."
-  }
+ {
+  "categoria": "Participar e ser atendido",
+  "pergunta": "A população pode acompanhar as sessões da Câmara Municipal?",
+  "destaque": "Pode, e não precisa avisar antes.",
+  "resposta": "As sessões são abertas. É só chegar ao Plenário, na Rua Cristiano Flores, 90, e ocupar a área do público. O Regimento pede traje adequado, silêncio e nenhuma manifestação de apoio ou de protesto durante os trabalhos.",
+  "passos": [],
+  "links": [
+   [
+    "Ver a agenda",
+    "agenda.html"
+   ],
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-148"
+   ]
+  ],
+  "fonte": "Regimento, art. 148, §§ 5º e 7º"
+ },
+ {
+  "categoria": "Participar e ser atendido",
+  "pergunta": "Posso falar na sessão?",
+  "destaque": "Sim, por até 10 minutos, na Tribuna Livre.",
+  "resposta": "Qualquer morador pode opinar sobre um projeto de lei na primeira discussão dele.",
+  "passos": [
+   [
+    "Escolha o projeto",
+    "Você só pode falar sobre a matéria que indicar."
+   ],
+   [
+    "Inscreva-se na Secretaria",
+    "Antes de a sessão começar."
+   ],
+   [
+    "Fale quando o presidente chamar",
+    "É ele quem define quantas pessoas falam por sessão."
+   ]
+  ],
+  "links": [
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-209"
+   ]
+  ],
+  "fonte": "Regimento, arts. 209 a 211"
+ },
+ {
+  "categoria": "Participar e ser atendido",
+  "pergunta": "Como solicitar acesso a informações públicas da Câmara Municipal?",
+  "destaque": "Peça pelo e-SIC. Não precisa dizer o motivo.",
+  "resposta": "A resposta sai em até 20 dias, que podem virar 30 se a Câmara justificar. Se ela negar, você tem 10 dias para recorrer.",
+  "passos": [],
+  "links": [
+   [
+    "Pedir uma informação",
+    "sic.html"
+   ]
+  ],
+  "fonte": "Lei nº 12.527/2011"
+ },
+ {
+  "categoria": "Participar e ser atendido",
+  "pergunta": "Como entrar em contato com um vereador?",
+  "destaque": "Ligue para (33) 3402-0100 ou mande e-mail para a Secretaria.",
+  "resposta": "Diga o nome do vereador e o assunto. Na página de cada um você vê antes o partido, as comissões e o que ele já propôs.",
+  "passos": [],
+  "links": [
+   [
+    "Escolher o vereador",
+    "vereadores.html"
+   ]
+  ],
+  "fonte": null
+ },
+ {
+  "categoria": "Participar e ser atendido",
+  "pergunta": "Onde faço uma reclamação ou uma denúncia?",
+  "destaque": "Na Ouvidoria, e dá para não se identificar.",
+  "resposta": "Serve também para elogio, sugestão e pedido de providência. O prazo de resposta é de 30 dias, prorrogável por mais 30. Guarde o número que aparece no fim.",
+  "passos": [],
+  "links": [
+   [
+    "Ir para a Ouvidoria",
+    "ouvidoria.html"
+   ]
+  ],
+  "fonte": "Lei nº 13.460/2017"
+ },
+ {
+  "categoria": "Participar e ser atendido",
+  "pergunta": "Perdi o número do protocolo. E agora?",
+  "destaque": "Procure a Secretaria com a data do pedido.",
+  "resposta": "O número é o que permite acompanhar o pedido pela internet. Sem ele, fale por telefone ou no balcão, de segunda a sexta, das 8h às 11h e das 13h às 17h.",
+  "passos": [],
+  "links": [
+   [
+    "Ver os contatos",
+    "contato.html"
+   ]
+  ],
+  "fonte": null
+ },
+ {
+  "categoria": "Participar e ser atendido",
+  "pergunta": "Preciso de uma certidão da Câmara. Quanto demora?",
+  "destaque": "Até 15 dias.",
+  "resposta": "O pedido vai para o presidente e deve dizer para que serve: defender um direito ou esclarecer uma situação de interesse pessoal.",
+  "passos": [],
+  "links": [
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-247"
+   ]
+  ],
+  "fonte": "Regimento, art. 247"
+ },
+ {
+  "categoria": "Participar e ser atendido",
+  "pergunta": "Minha associação pode opinar sobre um projeto?",
+  "destaque": "Pode, direto na comissão que estuda o projeto.",
+  "resposta": "Associação de classe, clube de serviço ou entidade comunitária faz o pedido ao presidente da Câmara. Se a comissão aceitar, marca dia, hora e tempo de fala.",
+  "passos": [],
+  "links": [
+   [
+    "Conhecer as comissões",
+    "comissoes.html"
+   ],
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-213"
+   ]
+  ],
+  "fonte": "Regimento, art. 213"
+ },
+ {
+  "categoria": "Como a Câmara decide",
+  "pergunta": "Quando são realizadas as sessões da Câmara Municipal?",
+  "destaque": "Duas vezes por mês, às segundas-feiras.",
+  "resposta": "O Regimento marca a segunda segunda-feira e a última do mês, às 20h. Na prática, o dia e a hora podem mudar: as últimas sessões registradas começaram entre 18h30 e 19h. Confira a agenda antes de sair de casa.",
+  "passos": [],
+  "links": [
+   [
+    "Ver a agenda",
+    "agenda.html"
+   ],
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-149"
+   ]
+  ],
+  "fonte": "Regimento, art. 149"
+ },
+ {
+  "categoria": "Como a Câmara decide",
+  "pergunta": "Qual é a diferença entre projeto de lei, requerimento e indicação?",
+  "destaque": "Um cria regra, outro cobra e o terceiro sugere.",
+  "resposta": "",
+  "passos": [
+   [
+    "Projeto de lei",
+    "Cria, muda ou acaba com uma lei. Se aprovado, vai para o prefeito sancionar ou vetar."
+   ],
+   [
+    "Requerimento",
+    "Pede uma informação ou uma providência."
+   ],
+   [
+    "Indicação",
+    "Sugere uma melhoria à Prefeitura, como calçar uma rua. A Prefeitura não é obrigada a fazer."
+   ]
+  ],
+  "links": [
+   [
+    "Ver as proposições",
+    "proposicoes.html"
+   ]
+  ],
+  "fonte": null
+ },
+ {
+  "categoria": "Como a Câmara decide",
+  "pergunta": "Como funciona a tramitação de uma proposição?",
+  "destaque": "O projeto passa por cinco etapas até virar lei.",
+  "resposta": "",
+  "passos": [
+   [
+    "Protocolo",
+    "O autor entrega o projeto na Secretaria."
+   ],
+   [
+    "Comissões",
+    "Grupos de três vereadores analisam e dão parecer."
+   ],
+   [
+    "Discussão",
+    "O Plenário debate. É aqui que o morador pode falar."
+   ],
+   [
+    "Votação",
+    "Os vereadores aprovam ou rejeitam."
+   ],
+   [
+    "Prefeito",
+    "Sanciona, e vira lei, ou veta, e o projeto volta para a Câmara."
+   ]
+  ],
+  "links": [
+   [
+    "Acompanhar um projeto",
+    "proposicoes.html"
+   ]
+  ],
+  "fonte": null
+ },
+ {
+  "categoria": "Como a Câmara decide",
+  "pergunta": "Quantos votos aprovam um projeto?",
+  "destaque": "Quase sempre, a metade mais um de quem está na sessão.",
+  "resposta": "Com nove vereadores, os casos mais importantes pedem mais:",
+  "passos": [
+   [
+    "Maioria simples",
+    "Metade mais um dos presentes. É a regra geral."
+   ],
+   [
+    "Maioria absoluta: 5 votos",
+    "Vale o total de vereadores, e não só quem foi."
+   ],
+   [
+    "Dois terços: 6 votos",
+    "Para as decisões em que a lei exige esse número."
+   ]
+  ],
+  "links": [
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-192"
+   ]
+  ],
+  "fonte": "Regimento, art. 192"
+ },
+ {
+  "categoria": "Como a Câmara decide",
+  "pergunta": "E se faltarem vereadores?",
+  "destaque": "Com menos de 5 presentes, não há sessão.",
+  "resposta": "O presidente espera 15 minutos. Se o número não se completar, ele registra em ata quem veio e encerra. Só a sessão solene pode acontecer com qualquer número.",
+  "passos": [],
+  "links": [
+   [
+    "Ver a presença de cada um",
+    "atividade-dos-vereadores.html"
+   ],
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-155"
+   ]
+  ],
+  "fonte": "Regimento, arts. 155 e 159"
+ },
+ {
+  "categoria": "Como a Câmara decide",
+  "pergunta": "Como saber o que vai ser votado?",
+  "destaque": "Pela pauta, divulgada 48 horas antes.",
+  "resposta": "A lista do que será discutido e votado se chama ordem do dia. É a segunda parte da sessão. A primeira, o expediente, é para ler a ata e os documentos que chegaram.",
+  "passos": [],
+  "links": [
+   [
+    "Ver sessões e pautas",
+    "sessoes.html"
+   ],
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-212"
+   ]
+  ],
+  "fonte": "Regimento, arts. 158 e 212"
+ },
+ {
+  "categoria": "Como a Câmara decide",
+  "pergunta": "O voto dos vereadores é secreto?",
+  "destaque": "Não. A regra é o voto público.",
+  "resposta": "No dia a dia, quem é a favor fica sentado e quem é contra se levanta. Em casos como o julgamento das contas da Prefeitura, cada vereador é chamado pelo nome e responde sim ou não. O Regimento de 2007 ainda prevê voto secreto em poucas situações, como a eleição da Mesa.",
+  "passos": [],
+  "links": [
+   [
+    "Ver as votações",
+    "votacoes.html"
+   ],
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-194"
+   ]
+  ],
+  "fonte": "Regimento, arts. 194 a 198"
+ },
+ {
+  "categoria": "Como a Câmara decide",
+  "pergunta": "O que é um parecer?",
+  "destaque": "É a opinião escrita da comissão sobre um projeto.",
+  "resposta": "Ela diz se o projeto respeita a lei, se cabe no orçamento e se convém ao município. O parecer orienta, mas quem decide é o Plenário.",
+  "passos": [],
+  "links": [
+   [
+    "Conhecer as comissões",
+    "comissoes.html"
+   ]
+  ],
+  "fonte": null
+ },
+ {
+  "categoria": "Quem faz o quê",
+  "pergunta": "Qual é a função da Câmara Municipal?",
+  "destaque": "Fazer as leis e vigiar a Prefeitura.",
+  "resposta": "Ela também julga as contas do prefeito e cuida da própria administração. Quem tapa buraco, contrata médico e recolhe lixo é a Prefeitura. O papel da Câmara é cobrar.",
+  "passos": [],
+  "links": [
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-2"
+   ]
+  ],
+  "fonte": "Regimento, arts. 2º a 7º"
+ },
+ {
+  "categoria": "Quem faz o quê",
+  "pergunta": "O que faz um vereador?",
+  "destaque": "Propõe, vota e fiscaliza em nome de quem mora aqui.",
+  "resposta": "Ele não executa obra nem libera dinheiro. O que pode fazer é apresentar projeto, cobrar explicação do prefeito, chamar secretário para depor e pedir investigação.",
+  "passos": [],
+  "links": [
+   [
+    "Ver o que cada um já propôs",
+    "atividade-dos-vereadores.html"
+   ]
+  ],
+  "fonte": null
+ },
+ {
+  "categoria": "Quem faz o quê",
+  "pergunta": "O que é a Mesa Diretora?",
+  "destaque": "São os três vereadores que comandam a Câmara.",
+  "resposta": "O presidente conduz as sessões e responde pela Câmara. O vice o substitui. O secretário cuida das atas e da pauta. A Mesa atual fica até 31/12/2026.",
+  "passos": [],
+  "links": [
+   [
+    "Ver quem são",
+    "estrutura.html"
+   ]
+  ],
+  "fonte": null
+ },
+ {
+  "categoria": "Quem faz o quê",
+  "pergunta": "O que são as comissões da Câmara Municipal?",
+  "destaque": "Três grupos que estudam os projetos antes da votação.",
+  "resposta": "Uma olha a legalidade, outra o dinheiro e a terceira cuida de obras, educação e saúde. Cada uma tem presidente, relator e membro. Elas também podem chamar audiência pública.",
+  "passos": [],
+  "links": [
+   [
+    "Ver os integrantes",
+    "comissoes.html"
+   ],
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-55"
+   ]
+  ],
+  "fonte": "Regimento, art. 55"
+ },
+ {
+  "categoria": "Quem faz o quê",
+  "pergunta": "Como a Câmara fiscaliza o prefeito?",
+  "destaque": "Pedindo documentos, convocando secretários e julgando as contas.",
+  "resposta": "Se houver um fato grave e definido, três dos nove vereadores já bastam para pedir uma Comissão de Inquérito, que tem poder de investigar.",
+  "passos": [],
+  "links": [
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-52"
+   ]
+  ],
+  "fonte": "Regimento, arts. 52, 55 e 222"
+ },
+ {
+  "categoria": "Quem faz o quê",
+  "pergunta": "Quem julga as contas da Prefeitura?",
+  "destaque": "Os vereadores, depois do parecer do Tribunal de Contas.",
+  "resposta": "Recebido o parecer, a Câmara tem 120 dias para decidir. A votação é nominal: dá para saber como cada um votou.",
+  "passos": [],
+  "links": [
+   [
+    "Ler o artigo no Regimento",
+    "regimento.html#art-222"
+   ]
+  ],
+  "fonte": "Regimento, arts. 197 e 222, § 5º"
+ },
+ {
+  "categoria": "Contas e transparência",
+  "pergunta": "Preciso de senha para ver os gastos?",
+  "destaque": "Não. É aberto e sem cadastro.",
+  "resposta": "Receitas, despesas, salários, diárias, licitações e contratos ficam no Portal da Transparência. Se não encontrar alguma coisa, peça pelo e-SIC.",
+  "passos": [],
+  "links": [
+   [
+    "Ver onde está cada informação",
+    "transparencia.html"
+   ]
+  ],
+  "fonte": null
+ },
+ {
+  "categoria": "Contas e transparência",
+  "pergunta": "Qual a diferença entre valor empenhado, liquidado e pago?",
+  "destaque": "São três momentos da mesma despesa.",
+  "resposta": "",
+  "passos": [
+   [
+    "Empenhado",
+    "A Câmara reservou o dinheiro para aquela compra."
+   ],
+   [
+    "Liquidado",
+    "O produto chegou ou o serviço foi feito, e alguém conferiu."
+   ],
+   [
+    "Pago",
+    "O dinheiro saiu da conta."
+   ]
+  ],
+  "links": [],
+  "fonte": null
+ },
+ {
+  "categoria": "Contas e transparência",
+  "pergunta": "Em quanto tempo um gasto precisa aparecer?",
+  "destaque": "Até o primeiro dia útil depois do registro na contabilidade.",
+  "resposta": "É o que a lei chama de tempo real. Se você souber de um gasto antigo que não aparece, avise a Ouvidoria.",
+  "passos": [],
+  "links": [
+   [
+    "Ir para a Ouvidoria",
+    "ouvidoria.html"
+   ]
+  ],
+  "fonte": "Lei Complementar nº 131/2009 e decreto federal que a regulamenta"
+ },
+ {
+  "categoria": "Contas e transparência",
+  "pergunta": "O que acontece com quem não publica?",
+  "destaque": "O município pode ficar sem receber transferências voluntárias.",
+  "resposta": "São repasses de convênio, por exemplo, que o estado e a União fazem sem obrigação. Os Tribunais de Contas também dão nota para cada órgão, e o resultado é público.",
+  "passos": [],
+  "links": [
+   [
+    "Ver a nota no Radar",
+    "https://radardatransparencia.atricon.org.br/"
+   ]
+  ],
+  "fonte": "Lei Complementar nº 131/2009"
+ },
+ {
+  "categoria": "Contas e transparência",
+  "pergunta": "Quais leis garantem o meu acesso?",
+  "destaque": "Duas leis federais e um decreto do município.",
+  "resposta": "",
+  "passos": [
+   [
+    "Lei nº 12.527/2011",
+    "A Lei de Acesso à Informação: você pede e o órgão responde."
+   ],
+   [
+    "Lei Complementar nº 131/2009",
+    "Obriga a publicar os gastos na internet."
+   ],
+   [
+    "Decreto Municipal nº 125/2017",
+    "Aplica a Lei de Acesso em Alpercata."
+   ]
+  ],
+  "links": [],
+  "fonte": null
+ },
+ {
+  "categoria": "Contas e transparência",
+  "pergunta": "Onde encontro as leis do município?",
+  "destaque": "Na consulta de leis, por número, ano ou assunto.",
+  "resposta": "As regras de funcionamento da própria Câmara ficam em outro lugar, o Regimento Interno. Aqui ele pode ser pesquisado artigo por artigo.",
+  "passos": [],
+  "links": [
+   [
+    "Pesquisar leis",
+    "leis.html"
+   ],
+   [
+    "Abrir o Regimento",
+    "regimento.html"
+   ]
+  ],
+  "fonte": null
+ }
 ]

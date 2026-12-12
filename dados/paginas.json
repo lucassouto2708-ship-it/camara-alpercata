@@ -50,8 +50,14 @@
  {
   "titulo": "Estrutura organizacional",
   "arquivo": "estrutura.html",
-  "descricao": "Como a Câmara é formada, quem responde por cada parte e o que cada uma faz.",
+  "descricao": "Como a Câmara é formada e o que faz cada parte dela.",
   "termos": "organograma competências atribuições mesa diretora setores"
+ },
+ {
+  "titulo": "Regimento Interno",
+  "arquivo": "regimento.html",
+  "descricao": "As regras de funcionamento da Câmara, em 263 artigos. Pesquise por assunto ou pelo número do artigo.",
+  "termos": "regimento interno regras artigo resolução normas quórum tribuna livre"
  },
  {
   "titulo": "Comissões",
@@ -60,16 +66,16 @@
   "termos": "comissão justiça finanças obras saúde educação"
  },
  {
-  "titulo": "Contato e horário",
-  "arquivo": "contato.html",
-  "descricao": "Endereço, telefone, e-mail e horário de atendimento da Câmara.",
-  "termos": "endereço telefone email horário funcionamento onde fica"
- },
- {
   "titulo": "Vereadores",
   "arquivo": "vereadores.html",
   "descricao": "Os 9 vereadores do mandato de 2025 a 2028.",
   "termos": "vereador parlamentar partido bancada"
+ },
+ {
+  "titulo": "Contato e horário",
+  "arquivo": "contato.html",
+  "descricao": "Endereço, telefone, e-mail e horário de atendimento da Câmara.",
+  "termos": "endereço telefone email horário funcionamento onde fica"
  },
  {
   "titulo": "Acesso à Informação (e-SIC)",
@@ -87,13 +93,19 @@
   "titulo": "Carta de Serviços ao Usuário",
   "arquivo": "carta-de-servicos.html",
   "descricao": "O que a Câmara oferece, o que é preciso e quanto tempo leva.",
-  "termos": "serviços como usar prazo atendimento"
+  "termos": "serviços como usar prazo atendimento certidão tribuna livre"
  },
  {
   "titulo": "Perguntas frequentes",
   "arquivo": "perguntas.html",
-  "descricao": "Dúvidas comuns sobre a Câmara, os vereadores e a transparência.",
+  "descricao": "A resposta curta primeiro. Se quiser saber mais, está logo abaixo.",
   "termos": "faq dúvidas ajuda"
+ },
+ {
+  "titulo": "Diário Oficial",
+  "arquivo": "diario-oficial.html",
+  "descricao": "As publicações oficiais da Câmara, edição por edição.",
+  "termos": "diário oficial edição publicação edital aviso dispensa licitação"
  },
  {
   "titulo": "Notícias",
