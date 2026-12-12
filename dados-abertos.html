@@ -122,7 +122,7 @@
       <section><h2>Regras de uso</h2><ul class="pontos-texto"><li>O uso é livre, inclusive comercial, e não exige cadastro.</li><li>Cite a fonte: Câmara Municipal de Alpercata, com a data em que baixou.</li><li>Não altere os dados apresentando o resultado como oficial.</li><li>Datas seguem o padrão ano-mês-dia, e valores usam ponto como separador decimal.</li></ul></section>
       <section class="todo"><h2>Acesso por programa</h2><p>Os endereços são fixos e aceitam leitura automática. Exemplo em Python:</p>
       <pre><code>import json, urllib.request
-url = "https://ENDERECO-DO-SITE/dados/vereadores.json"
+url = "https://lucassouto2708-ship-it.github.io/camara-alpercata/dados/vereadores.json"
 for v in json.load(urllib.request.urlopen(url)):
     print(v["nome"], v["partido"])</code></pre></section>
       </div>

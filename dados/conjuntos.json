@@ -148,12 +148,12 @@
    },
    {
     "k": "data",
-    "r": "Sessão",
+    "r": "Data",
     "t": "data"
    },
    {
     "k": "pdf",
-    "r": "Ata",
+    "r": "Documento",
     "t": "pdf"
    }
   ],

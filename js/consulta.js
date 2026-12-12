@@ -28,6 +28,10 @@ function baixar(nome, tipo, texto) {
 // Planilhas executam células que começam com = + - @; o apóstrofo impede isso
 const csv = v => { let t = String(v ?? ''); if (/^[=+\-@\t]/.test(t) && isNaN(t)) t = `'${t}`; return /[";\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
 
+// No celular, a aba atual aparece inteira
+const abaAtual = document.querySelector('.lateral [aria-current]');
+if (abaAtual) { const ul = abaAtual.closest('ul'); ul.scrollLeft = abaAtual.offsetLeft - ul.offsetLeft - (ul.clientWidth - abaAtual.offsetWidth) / 2; }
+
 try {
   const [{ colunas, filtros }, { itens, atualizado, declaracao, fonte }] = await Promise.all([d.conjunto(id), d.registros(id)]);
   if (!itens.length) vazio(colunas, declaracao); else tabela(colunas, filtros, itens, atualizado, fonte);

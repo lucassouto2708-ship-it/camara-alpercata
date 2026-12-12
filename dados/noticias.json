@@ -4,20 +4,20 @@
     "titulo": "🎄 FELIZ NATAL 2026! 🌟",
     "data": "2026-11-23",
     "resumo": "Trabalhando pelo povo, construindo um futuro melhor.",
-    "imagem": "imagens/noticias/feliz-natal-2026.png",
+    "imagem": "imagens/noticias/mini/arte-natal.webp",
     "origem": "https://camaraalpercata.mg.gov.br/noticia/feliz-natal-2026",
-    "miniatura": "imagens/noticias/mini/feliz-natal-2026.webp",
+    "miniatura": "imagens/noticias/mini/arte-natal.webp",
     "texto": "🎄 FELIZ NATAL 2026! 🌟\nUma mensagem da Câmara Municipal a toda a população.\nNeste Natal, renovamos nossos sentimentos de esperança, união, paz e solidariedade.\nQue o espírito natalino ilumine cada lar, fortaleça os laços familiares e inspire a construção de uma sociedade mais justa, humana e fraterna.\nA Câmara Municipal reafirma seu compromisso de trabalhar com responsabilidade, transparência e dedicação pelo bem-estar de toda a população.\nQue o nascimento de Jesus Cristo renove nossa fé e que o novo ano seja marcado por saúde, prosperidade e grandes conquistas.\n🎁 A Câmara Municipal deseja a todos os cidadãos e suas famílias um Feliz Natal e um próspero Ano Novo!\nCâmara Municipal — Trabalhando pelo povo, construindo um futuro melhor."
   },
   {
     "slug": "2-de-novembro-dia-de-finados",
     "titulo": "2 DE NOVEMBRO | DIA DE FINADOS",
     "data": "2026-10-28",
-    "resumo": "Hoje é um dia de reflexão, saudade e respeito à memória daqueles que já partiram, mas que permanecem vivos em nossos corações.Que as boas lembranças sejam fonte de conforto e que o amor e os ensinamentos deixados continuem presentes em nossas vidas. 💙Neste Dia de Finados, presta sua homenagem a todas as famílias, desejando paz, serenidade ...",
-    "imagem": "imagens/noticias/2-de-novembro-dia-de-finados.png",
+    "resumo": "Hoje é um dia de reflexão, saudade e respeito à memória daqueles que já partiram, mas que permanecem vivos em nossos corações.Que as boas lembranças sejam fonte de conforto e que o amor e os ensinamentos deixados continuem presentes em nossas vidas. 💙Neste Dia de Finados, a Câmara presta sua homenagem a todas as famílias, desejando paz, serenidade ...",
+    "imagem": "imagens/noticias/mini/arte-finados.webp",
     "origem": "https://camaraalpercata.mg.gov.br/noticia/2-de-novembro-dia-de-finados",
-    "miniatura": "imagens/noticias/mini/2-de-novembro-dia-de-finados.webp",
-    "texto": "Hoje é um dia de reflexão, saudade e respeito à memória daqueles que já partiram, mas que permanecem vivos em nossos corações.\nQue as boas lembranças sejam fonte de conforto e que o amor e os ensinamentos deixados continuem presentes em nossas vidas. 💙\nNeste Dia de Finados, presta sua homenagem a todas as famílias, desejando paz, serenidade e conforto.\n🕯️ Porque quem amamos nunca será esquecido."
+    "miniatura": "imagens/noticias/mini/arte-finados.webp",
+    "texto": "Hoje é um dia de reflexão, saudade e respeito à memória daqueles que já partiram, mas que permanecem vivos em nossos corações.\nQue as boas lembranças sejam fonte de conforto e que o amor e os ensinamentos deixados continuem presentes em nossas vidas. 💙\nNeste Dia de Finados, a Câmara presta sua homenagem a todas as famílias, desejando paz, serenidade e conforto.\n🕯️ Porque quem amamos nunca será esquecido."
   },
   {
     "slug": "marco-lilas-e-azul-marinho",
@@ -104,9 +104,9 @@
     "titulo": "Julho Amarelo",
     "data": "2025-07-01",
     "resumo": "As hepatites B e C muitas vezes não apresentam sintomas, mas podem evoluir para doenças graves, como cirrose e câncer no fígado. Previna-se:",
-    "imagem": "imagens/noticias/julho-amarelo.jpeg",
+    "imagem": "imagens/noticias/mini/arte-julho-amarelo.webp",
     "origem": "https://camaraalpercata.mg.gov.br/noticia/julho-amarelo",
-    "miniatura": "imagens/noticias/mini/julho-amarelo.webp",
+    "miniatura": "imagens/noticias/mini/arte-julho-amarelo.webp",
     "texto": "✔ Faça o teste gratuito\n✔ Use preservativo\n✔ Evite compartilhar objetos cortantes\n✔ Vacine-se contra a hepatite B\n🏥 Procure a unidade de saúde mais próxima e cuide da sua saúde!\nInformação salva vidas. Prevenção é o melhor caminho."
   },
   {
@@ -114,9 +114,9 @@
     "titulo": "Junho Vermelho",
     "data": "2025-06-05",
     "resumo": "Junho Vermelho: Doe Sangue, Doe Vida!",
-    "imagem": "imagens/noticias/junho-vermelho-2.jpeg",
+    "imagem": "imagens/noticias/mini/arte-junho-vermelho.webp",
     "origem": "https://camaraalpercata.mg.gov.br/noticia/junho-vermelho-2",
-    "miniatura": "imagens/noticias/mini/junho-vermelho-2.webp",
+    "miniatura": "imagens/noticias/mini/arte-junho-vermelho.webp",
     "texto": "Você sabia? Uma única doação pode salvar até 4 vidas. O processo é rápido, seguro e pode ser o motivo do sorriso de alguém amanhã. Convide seus amigos, familiares e colegas. Seja a esperança de quem precisa!\n✅ Doe sangue.\n✅ Doe amor.\n✅ Doe vida.\n📍Procure o hemocentro mais próximo e participe dessa corrente do bem!\n#JunhoVermelho #DoeSangue #SalveVidas #SejaUmDoador"
   },
   {
@@ -134,9 +134,9 @@
     "titulo": "Abril Verde",
     "data": "2025-04-28",
     "resumo": "O mês de abril é marcado pelo Movimento Abril Verde, instituído para a conscientização sobre a segurança e saúde no trabalho. Com o tema “Trabalhar sim, adoecer não”, a Secretaria da Saúde (Sesa) chama atenção para a campanha, que tem como objetivo sensibilizar a população para que o movimento permaneça em debate por todo o ano. Abril foi esc...",
-    "imagem": "imagens/noticias/abril-verde.jpeg",
+    "imagem": "imagens/noticias/mini/arte-abril-verde.webp",
     "origem": "https://camaraalpercata.mg.gov.br/noticia/abril-verde",
-    "miniatura": "imagens/noticias/mini/abril-verde.webp",
+    "miniatura": "imagens/noticias/mini/arte-abril-verde.webp",
     "texto": null
   },
   {

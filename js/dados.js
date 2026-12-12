@@ -12,6 +12,7 @@ export function arrumar(t) {
   const letras = t.replace(/[^\p{L}]/gu, '');
   if (letras.replace(/[^\p{Lu}]/gu, '').length > letras.length * 0.6)
     t = t.toLowerCase().replace(NOMES, m => m === 'mg' ? 'MG' : m.replace(/\b\w/g, c => c.toUpperCase()));
+  t = t.replace(/(\d)\. (?=\d{3}\b)/g, '$1.').replace(/VicePrefeito/g, 'Vice-Prefeito').replace(/credito especial/g, 'crédito especial').replace(/ e da outras/g, ' e dá outras');
   return t.charAt(0).toUpperCase() + t.slice(1);
 }
 const nomeProprio = t => t.toLowerCase().replace(/(^|\s)(\p{L})/gu, (m, e, c) => e + c.toUpperCase())
@@ -36,7 +37,7 @@ export const BASE = {
   diario: () => ler('diario'),
   sessoes: () => ler('sessoes'),
   atas: () => ler('atas'),
-  votacoes: async () => (await ler('votacoes')).map(v => ({ ...v, documento: v.documento.replace(' Nº ', ' nº '), autoria: nomeProprio(v.autoria), data: dataDaSessao(v.sessao) })),
+  votacoes: async () => (await ler('votacoes')).map(v => ({ ...v, documento: v.documento.replace(' Nº ', ' nº ').replace('Extraordinaria', 'Extraordinária'), autoria: nomeProprio(v.autoria), data: dataDaSessao(v.sessao) })),
 };
 const doBanco = async c => (await banco.listar(c, BASE[c] ?? (async () => []))).filter(l => l.publicado)
   .map(l => ({ ...l.dados, id: l.id })).sort((a, b) => (b.data ?? '').localeCompare(a.data ?? ''));
@@ -64,6 +65,7 @@ export const videos = async () => (await doBanco('videos')).map(v => ({ ...v, yt
 export const ajustes = async () => (await doBanco('ajustes'))[0] ?? {};
 
 const sessoes = () => doBanco('sessoes');
+const CURTO = { CLJR: 'Legislação e Justiça', CFCPO: 'Finanças e Orçamento', COESSP: 'Obras, Educação e Saúde' };
 const REGISTROS = {
   leis, votacoes,
   proposicoes: async () => (await proposicoes()).map(p => ({ ...p, pdf: p.pdf || p.origem })),
@@ -76,7 +78,7 @@ const REGISTROS = {
     const [vs, at, ss] = await Promise.all([vereadores(), ler('atividade'), sessoes()]);
     return vs.map(v => {
       const presencas = ss.filter(s => s.presenca[v.slug] === 'Presente').length;
-      return { nome: v.nome, partido: v.partido, total: at[v.slug].total, presencas, faltas: ss.length - presencas, comissoes: v.comissoes.map(c => `${c.sigla} (${c.funcao.toLowerCase()})`).join(', ') || 'Nenhuma' };
+      return { nome: v.nome, partido: v.partido, total: at[v.slug].total, presencas, faltas: ss.length - presencas, comissoes: v.comissoes.map(c => `${CURTO[c.sigla]} (${c.funcao.toLowerCase()})`).join(', ') || 'Nenhuma' };
     });
   },
 };
