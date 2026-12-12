@@ -1,5 +1,7 @@
 import * as d from './dados.js';
 import { carrossel } from './carrossel.js';
+import { mostrarVideos } from './video.js';
+import { compromisso } from './compromisso.js';
 const { esc, url, data } = d;
 const $ = id => document.getElementById(id);
 // Cada bloco carrega sozinho: se um falhar, o resto da página continua
@@ -22,13 +24,19 @@ bloco('noticias', async () => {
 });
 
 bloco('agora', async () => {
-  const ps = (await d.proposicoes()).filter(p => !/^(Exmo|O Vereador que)/.test(p.ementa)).slice(0, 3);
-  $('agora').innerHTML = ps.map(p => `<li><a href="${url(p.pdf || p.origem)}"><span class="fase${p.resultado ? ' ok' : ''}">${esc(p.resultado || p.fase)}</span><b>${esc(p.tipo)} nº ${esc(p.numero)}</b><span class="ementa">${esc(p.ementa)}</span></a></li>`).join('');
+  const ps = (await d.proposicoes()).filter(p => !/^(Exmo|O Vereador que)/.test(p.ementa)).slice(0, 2);
+  $('agora').innerHTML = ps.map(p => `<li><a href="${url(p.pdf || p.origem)}"><b>${esc(p.tipo)} nº ${esc(p.numero)}</b><span class="fase${p.resultado ? ' ok' : ''}">${esc(p.resultado || p.fase)}</span><span class="ementa">${esc(p.ementa)}</span></a></li>`).join('');
 });
+
+bloco('agenda', async () => {
+  const as = (await d.agenda()).filter(a => a.data >= d.hoje()).reverse().slice(0, 3);
+  $('agenda').innerHTML = as.map(compromisso).join('') || '<li>Nenhum compromisso marcado.</li>';
+});
+bloco('videos', async () => mostrarVideos($('videos'), (await d.videos()).slice(0, 3)));
 
 bloco('materias', async () => {
   // Ementas que são só fórmula de abertura não dizem o assunto: ficam para a busca
-  const ps = (await d.proposicoes()).filter(p => !/^(Exmo|O Vereador que)/.test(p.ementa)).slice(3, 8);
+  const ps = (await d.proposicoes()).filter(p => !/^(Exmo|O Vereador que)/.test(p.ementa)).slice(2, 7);
   $('materias').innerHTML = ps.map(p => `<li>
     <h3><a href="${url(p.pdf || p.origem)}">${esc(p.tipo)} nº ${esc(p.numero)}</a></h3>
     <p>${esc(p.ementa)}</p>

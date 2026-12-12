@@ -1,0 +1,86 @@
+[
+ {
+  "titulo": "Sessão Ordinária",
+  "tipo": "Sessão",
+  "emDias": 3,
+  "hora": "19:00",
+  "local": "Sede da Câmara",
+  "descricao": "Discussão e votação das matérias em pauta. Aberta ao público.",
+  "exemplo": true
+ },
+ {
+  "titulo": "Reunião da Comissão de Finanças",
+  "tipo": "Comissão",
+  "emDias": 6,
+  "hora": "14:00",
+  "local": "Sede da Câmara",
+  "descricao": "Análise de projetos antes da votação em plenário.",
+  "exemplo": true
+ },
+ {
+  "titulo": "Audiência pública sobre o orçamento",
+  "tipo": "Audiência pública",
+  "emDias": 10,
+  "hora": "18:30",
+  "local": "Sede da Câmara",
+  "descricao": "Qualquer morador pode participar e falar.",
+  "exemplo": true
+ },
+ {
+  "titulo": "Visita de alunos à Câmara",
+  "tipo": "Evento",
+  "emDias": 17,
+  "hora": "09:00",
+  "local": "Sede da Câmara",
+  "descricao": "Estudantes conhecem o plenário e o trabalho dos vereadores.",
+  "exemplo": true
+ },
+ {
+  "titulo": "6ª Sessão Ordinária",
+  "tipo": "Sessão",
+  "data": "2026-04-23",
+  "hora": "19:00",
+  "local": "Sede da Câmara",
+  "descricao": null
+ },
+ {
+  "titulo": "4ª Sessão Ordinária",
+  "tipo": "Sessão",
+  "data": "2026-03-30",
+  "hora": "19:00",
+  "local": "Sede da Câmara",
+  "descricao": null
+ },
+ {
+  "titulo": "5ª Sessão Ordinária",
+  "tipo": "Sessão",
+  "data": "2026-03-26",
+  "hora": null,
+  "local": "Sede da Câmara",
+  "descricao": null
+ },
+ {
+  "titulo": "10ª Sessão Ordinária",
+  "tipo": "Sessão",
+  "data": "2025-12-02",
+  "hora": "19:00",
+  "local": "Sede da Câmara",
+  "descricao": null
+ },
+ {
+  "titulo": "9ª Sessão Ordinária",
+  "tipo": "Sessão",
+  "data": "2025-12-01",
+  "hora": "19:00",
+  "local": "Sede da Câmara",
+  "descricao": null
+ },
+ {
+  "titulo": "8ª Sessão Ordinária",
+  "tipo": "Sessão",
+  "data": "2025-11-25",
+  "hora": "18:30",
+  "local": "Sede da Câmara",
+  "descricao": null
+ }
+]

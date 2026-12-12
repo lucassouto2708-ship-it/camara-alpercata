@@ -102,6 +102,18 @@
   "termos": "notícia novidades imprensa"
  },
  {
+  "titulo": "Agenda",
+  "arquivo": "agenda.html",
+  "descricao": "Sessões, reuniões, audiências e eventos da Câmara.",
+  "termos": "calendário compromissos data sessão audiência evento próxima"
+ },
+ {
+  "titulo": "Vídeos",
+  "arquivo": "videos.html",
+  "descricao": "Assista aqui aos vídeos do canal da Câmara.",
+  "termos": "vídeo youtube assistir gravação canal instagram facebook redes sociais"
+ },
+ {
   "titulo": "Privacidade e proteção de dados",
   "arquivo": "privacidade.html",
   "descricao": "Como a Câmara cuida dos seus dados pessoais.",

@@ -18,11 +18,21 @@ const nomeProprio = t => t.toLowerCase().replace(/(^|\s)(\p{L})/gu, (m, e, c) =>
   .replace(/\s(D[aeo]s?|E)(?=\s)/g, m => m.toLowerCase());
 
 const dataDaSessao = t => t.match(/(\d\d)\/(\d\d)\/(\d{4})/)?.slice(1).reverse().join('-') ?? null;
+export const hoje = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+function diaUtil(n) {
+  const d = new Date(`${hoje()}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  while ([0, 6].includes(d.getUTCDay())) d.setUTCDate(d.getUTCDate() + 1);
+  return d.toISOString().slice(0, 10);
+}
 // Conteúdo de partida, já arrumado. No Supabase ele entra por supabase/semente.sql
 export const BASE = {
   noticias: async () => (await ler('noticias')).map(n => ({ ...n, titulo: arrumar(n.titulo.replace(/\p{Extended_Pictographic}/gu, '').replace(' | ', ': ')), resumo: n.resumo.replace(/([.!?])(?=\p{Lu}\p{Ll})/gu, '$1 ') })),
   leis: async () => (await ler('legislacoes.amostra')).map(l => ({ ...l, ementa: arrumar(l.ementa) })),
   proposicoes: async () => (await ler('proposicoes.amostra')).filter(p => !p.teste).map(p => ({ ...p, ementa: arrumar(p.ementa), autores: nomeProprio(p.autores), fase: p.resultado || p.fase })),
+  // Os exemplos da agenda guardam "daqui a N dias", para a demonstração sempre ter o que mostrar
+  agenda: async () => (await ler('agenda')).map(({ emDias, ...a }) => emDias ? { ...a, data: diaUtil(emDias) } : a),
+  videos: () => ler('videos'),
   sessoes: () => ler('sessoes'),
   atas: () => ler('atas'),
   votacoes: async () => (await ler('votacoes')).map(v => ({ ...v, documento: v.documento.replace(' Nº ', ' nº '), autoria: nomeProprio(v.autoria), data: dataDaSessao(v.sessao) })),
@@ -36,7 +46,17 @@ export const perguntas = () => ler('faq');
 export const votacoes = () => doBanco('votacoes');
 export const leis = () => doBanco('leis');
 export const proposicoes = () => doBanco('proposicoes');
-export const noticias = async () => (await doBanco('noticias')).map(n => ({ ...n, miniatura: n.miniatura || 'imagens/brasao/brasao.webp', origem: n.origem || `noticia.html?n=${encodeURIComponent(n.id)}` }));
+export const noticias = async () => (await doBanco('noticias')).map(n => ({ ...n, miniatura: n.miniatura || 'imagens/brasao/brasao.webp', origem: `noticia.html?n=${encodeURIComponent(n.slug ?? n.id)}`, corpo: corpo(n) }));
+// Resumo e texto em parágrafos, sem repetir quando o resumo é só o começo do texto
+function corpo({ resumo, texto }) {
+  const junto = t => t.replace(/\s/g, '').slice(0, 60);
+  const partes = !texto ? [resumo] : junto(texto) === junto(resumo) ? [texto] : [resumo, texto];
+  return partes.join('\n').split(/\n+/);
+}
+export const agenda = () => doBanco('agenda');
+// Aceita qualquer endereço do YouTube: youtu.be/…, watch?v=…, shorts/…, live/…, embed/…
+export const idYoutube = u => String(u ?? '').match(/^https:\/\/(?:www\.|m\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|live\/|embed\/))([\w-]{11})(?![\w-])/)?.[1] ?? null;
+export const videos = async () => (await doBanco('videos')).map(v => ({ ...v, yt: idYoutube(v.link) })).filter(v => v.yt);
 export const ajustes = async () => (await doBanco('ajustes'))[0] ?? {};
 
 const sessoes = () => doBanco('sessoes');

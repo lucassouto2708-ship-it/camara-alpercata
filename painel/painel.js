@@ -1,14 +1,17 @@
 // Painel da secretaria: publica e edita o que aparece no site.
 import { banco, DEMO } from '../js/banco.js';
-import { BASE, vereadores, esc, data } from '../js/dados.js';
+import { BASE, vereadores, esc, data, hoje, idYoutube } from '../js/dados.js';
 const $ = s => document.querySelector(s);
-const hoje = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
 const O = true; // obrigatório
 
 // Cada campo: [chave, rótulo, tipo, obrigatório, opções]
 const SECOES = {
   noticias: { nome: 'Notícias', um: 'notícia', f: true, titulo: d => d.titulo, site: 'noticias.html',
     campos: [['titulo', 'Título', 'texto', O], ['data', 'Data', 'data', O], ['resumo', 'Resumo, para a capa', 'longo', O], ['texto', 'Texto completo', 'grande'], ['imagem', 'Foto', 'imagem']] },
+  agenda: { nome: 'Agenda', um: 'compromisso', titulo: d => d.titulo, sub: d => [d.hora, d.local].filter(Boolean).join(', '), site: 'agenda.html',
+    campos: [['titulo', 'Compromisso', 'texto', O], ['tipo', 'Tipo', 'lista', O, ['Sessão', 'Comissão', 'Audiência pública', 'Evento']], ['data', 'Data', 'data', O], ['hora', 'Hora', 'hora'], ['local', 'Local', 'texto'], ['descricao', 'Descrição', 'longo']] },
+  videos: { nome: 'Vídeos', um: 'vídeo', titulo: d => d.titulo, site: 'videos.html',
+    campos: [['titulo', 'Título', 'texto', O], ['data', 'Data', 'data', O], ['link', 'Endereço do vídeo no YouTube', 'endereco', O]] },
   proposicoes: { nome: 'Proposições', um: 'proposição', f: true, titulo: d => `${d.tipo} nº ${d.numero}`, sub: d => d.ementa, site: 'proposicoes.html',
     campos: [['tipo', 'Tipo', 'lista', O, ['Projeto de Lei', 'Projeto de Lei Complementar', 'Projeto de Resolução', 'Projeto de Decreto Legislativo', 'Indicação', 'Requerimento', 'Moção']], ['numero', 'Número', 'texto', O], ['data', 'Data', 'data', O], ['ementa', 'Do que trata', 'longo', O], ['autores', 'Autor', 'autor', O],
       ['fase', 'Situação', 'lista', O, ['Protocolado', 'Nas comissões', 'Aguardando Apreciação Plenária', 'Aprovado', 'Rejeitado', 'Publicado']], ['pdf', 'Documento', 'arquivo']] },
@@ -69,7 +72,7 @@ function campo([k, rot, tipo, obr, ops], d) {
   if (tipo === 'imagem') return `<div class="todo">${rotulo}<div class="anexo"><img alt="Foto atual"${v ? ` src="${esc(v.startsWith('imagens/') ? `../${v}` : v)}"` : ' hidden'}><input id="${id}" type="file" accept="image/jpeg,image/png,image/webp" data-envia="${k}"><input type="hidden" name="${k}" value="${esc(v)}"></div></div>`;
   if (tipo === 'arquivo') return `<div class="todo">${rotulo}<div class="anexo"><input id="${id}" name="${k}" type="url" pattern="https://.*" placeholder="https://" value="${esc(v)}"><label class="secundario">Enviar PDF<input type="file" accept="application/pdf" data-envia="${k}" class="visually-hidden"></label></div></div>`;
   if (tipo === 'presenca') return `<fieldset class="todo"><legend>Presença</legend><div class="chamada-lista">${vs.map(x => `<label>${esc(x.nome)}<select name="p:${x.slug}">${['Presente', 'Ausente', 'Justificado'].map(o => `<option${(v || {})[x.slug] === o ? ' selected' : ''}>${o}</option>`).join('')}</select></label>`).join('')}</div></fieldset>`;
-  const t = { data: 'date', numero: 'number', endereco: 'url' }[tipo] ?? 'text';
+  const t = { data: 'date', numero: 'number', hora: 'time', endereco: 'url' }[tipo] ?? 'text';
   return `<div${tipo === 'endereco' ? ' class="todo"' : ''}>${rotulo}<input id="${id}" name="${k}" type="${t}"${t === 'number' ? ' min="0" max="99"' : ''}${t === 'url' ? ' pattern="https://.*" placeholder="https://"' : ''} value="${esc(v)}"${r}></div>`;
 }
 function editar(l) {
@@ -90,8 +93,9 @@ function colher(form, campos, antes) {
   if (d.presenca) { const p = Object.values(d.presenca); d.presentes = p.filter(x => x === 'Presente').length; d.ausentes = p.length - d.presentes; }
   if (secao === 'noticias') {
     if (d.imagem !== antes.imagem) d.miniatura = d.imagem;
-    if (d.texto && d.texto !== antes.texto) d.origem = null;   // com texto próprio, abre aqui e não no site antigo
   }
+  if (secao === 'agenda') delete d.exemplo;   // editado pela secretaria, deixa de ser exemplo
+  if (secao === 'videos' && !idYoutube(d.link)) throw new Error('Este endereço não é de um vídeo do YouTube.');
   if (secao === 'proposicoes') d.resultado = ['Aprovado', 'Rejeitado'].includes(d.fase) ? d.fase : null;
   return d;
 }

@@ -24,6 +24,8 @@ function ajustarMenu() {
 const obs = new ResizeObserver(ajustarMenu);
 obs.observe(barra);
 obs.observe(menu);
+ajustarMenu();
+setTimeout(() => barra.classList.add('pronta'), 300);
 
 const temMouse = matchMedia('(hover: hover)');
 for (const a of abas) {
