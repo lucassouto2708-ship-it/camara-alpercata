@@ -607,10 +607,10 @@ a.pessoa, a.membro { color: var(--texto); text-decoration: none; cursor: pointer
 .cartoes .sem-bola { grid-template-columns: 1fr !important; }
 .cartoes h3 { font-size: 1.1875rem; } .cartoes p { color: var(--suave); line-height: 1.5; } .cartoes small { color: var(--verde); font-weight: 600; font-size: .875rem; }
 .cartoes .outro a { background: var(--fundo-2); border-style: dashed; }
-.tijolos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: hidden; border-radius: 12px; background: var(--fundo-2); }
+.tijolos { display: grid; grid-template-columns: 1fr 1fr auto auto; overflow: hidden; border-radius: 12px; background: var(--fundo-2); }
 .tijolos li { display: grid; align-content: start; gap: .25rem; padding: 1.5rem; line-height: 1.45; }
 .tijolos li + li { border-inline-start: 1px solid var(--linha); }
-.tijolos .icone { inline-size: 1.75rem; block-size: 1.75rem; margin-block-end: .5rem; color: var(--verde); } .tijolos a { overflow-wrap: anywhere; }
+.tijolos .icone { inline-size: 1.75rem; block-size: 1.75rem; margin-block-end: .5rem; color: var(--verde); } .tijolos a { overflow-wrap: anywhere; } .tijolos .email { font-size: clamp(.6875rem, 3.9vw, 1.0625rem); white-space: nowrap; }
 .acao { padding: clamp(1.5rem, 3.5vw, 2.75rem); border-radius: 16px; background: linear-gradient(150deg, var(--barra), var(--barra-forte)); color: #fff; }
 .acao h2 { font-size: clamp(1.625rem, 1.2rem + 1.8vw, 2.375rem); margin: 0 0 .75rem; } .acao > p { font-size: 1.1875rem; max-inline-size: 40ch; }
 .acao .botao { margin-block-start: 1.75rem; } .contraste .acao { border: 1px solid #fff; }
@@ -729,7 +729,7 @@ a.pessoa, a.membro { color: var(--texto); text-decoration: none; cursor: pointer
 @media (min-width: 60rem) { .com-outras { grid-template-columns: 1fr 20rem; } }
 .outras h2 { font-size: 1.25rem; margin-block-end: 1rem; } .outras li + li { margin-block-start: 1rem; } .outras a { display: grid; grid-template-columns: 6rem 1fr; gap: 0 .875rem; align-items: center; color: var(--texto); font-weight: 620; line-height: 1.3; text-decoration: none; } .outras a:hover b { text-decoration: underline; } .outras img { inline-size: 6rem; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; } .outras time { display: block; color: var(--suave); font-size: .875rem; font-weight: 400; } .outras b { font-weight: inherit; }
 
-@media (max-width: 60rem) { .cartoes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tijolos { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tijolos li:nth-child(3) { border-inline-start: 0; } .tijolos li:nth-child(n+3) { border-block-start: 1px solid var(--linha); } .chamada-acao { grid-template-columns: minmax(0, 1fr); } .membros.grandes { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 60rem) { .cartoes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tijolos { grid-template-columns: minmax(0, 1fr) auto; } .tijolos li:nth-child(3) { border-inline-start: 0; } .tijolos li:nth-child(n+3) { border-block-start: 1px solid var(--linha); } .chamada-acao { grid-template-columns: minmax(0, 1fr); } .membros.grandes { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 48rem) {
   .servicos, .grade-texto { grid-template-columns: minmax(0, 1fr); }
   .ramos { grid-template-columns: minmax(0, 1fr); gap: 3rem; } .ramo::after, .ramo:last-child::before { display: none; } .ramo:first-child::before { block-size: 1.5rem; }
