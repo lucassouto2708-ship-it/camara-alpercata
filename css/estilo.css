@@ -610,7 +610,7 @@ a.pessoa, a.membro { color: var(--texto); text-decoration: none; cursor: pointer
 .tijolos { display: grid; grid-template-columns: 1fr 1fr auto auto; overflow: hidden; border-radius: 12px; background: var(--fundo-2); }
 .tijolos li { display: grid; align-content: start; gap: .25rem; padding: 1.5rem; line-height: 1.45; }
 .tijolos li + li { border-inline-start: 1px solid var(--linha); }
-.tijolos .icone { inline-size: 1.75rem; block-size: 1.75rem; margin-block-end: .5rem; color: var(--verde); } .tijolos a { overflow-wrap: anywhere; } .tijolos .email { font-size: clamp(.6875rem, 3.9vw, 1.0625rem); white-space: nowrap; }
+.tijolos .icone { inline-size: 1.75rem; block-size: 1.75rem; margin-block-end: .5rem; color: var(--verde); } .tijolos a { overflow-wrap: anywhere; } .tijolos .email { font-size: clamp(.6875rem, 3.5vw, 1.0625rem); white-space: nowrap; }
 .acao { padding: clamp(1.5rem, 3.5vw, 2.75rem); border-radius: 16px; background: linear-gradient(150deg, var(--barra), var(--barra-forte)); color: #fff; }
 .acao h2 { font-size: clamp(1.625rem, 1.2rem + 1.8vw, 2.375rem); margin: 0 0 .75rem; } .acao > p { font-size: 1.1875rem; max-inline-size: 40ch; }
 .acao .botao { margin-block-start: 1.75rem; } .contraste .acao { border: 1px solid #fff; }
