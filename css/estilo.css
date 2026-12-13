@@ -746,9 +746,10 @@ a.pessoa, a.membro { color: var(--texto); text-decoration: none; cursor: pointer
 }
 
 /* Horário por turno */
-.turnos { display: grid; gap: .25rem; margin-block-start: .375rem; } .contato dl .turnos { margin-block-start: .25rem; }
-.turnos span { display: grid; grid-template-columns: 4.25rem auto; justify-content: start; } .turnos b { font-weight: 500; color: var(--suave); }
-.rodape .turnos b { color: inherit; } .rodape .turnos { gap: 0; margin: 0; }
+.turnos { display: flex; margin-block-start: .625rem; }
+.turnos span { display: grid; white-space: nowrap; line-height: 1.35; } .turnos span + span { margin-inline-start: 1rem; padding-inline-start: 1rem; border-inline-start: 1px solid var(--linha); }
+.turnos b { font-size: .875rem; font-weight: 500; color: var(--suave); }
+.rodape .turnos { display: grid; margin: 0; } .rodape .turnos span { display: block; margin: 0; padding: 0; border: 0; line-height: inherit; } .rodape .turnos b { font-size: inherit; color: inherit; }
 
 /* ---------- Nossa História */
 .abre-historia { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 1.5rem 3rem; overflow: hidden; padding: clamp(1.5rem, 4vw, 3.5rem); border-radius: 16px; background: linear-gradient(150deg, var(--barra), var(--barra-forte)); color: #fff; }
