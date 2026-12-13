@@ -206,7 +206,12 @@ mark { background: var(--marca); color: inherit; border-radius: 2px; }
 .busca-abas label { position: relative; flex: none; padding: .625rem 1.125rem; border-radius: var(--raio) var(--raio) 0 0; background: rgb(255 255 255 / .14); font-weight: 600; cursor: pointer; transition: background .2s, color .2s; }
 .busca-abas label:hover { background: rgb(255 255 255 / .26); }
 .busca-abas label:has(:checked) { background: #fff; color: #125637; }
-.busca-abas label:has(:focus-visible) { outline: 3px solid var(--sol); outline-offset: -3px; }
+/* O contorno amarelo dá a volta na aba escolhida e no campo, como uma peça só: a aba fica por cima e tapa a linha entre os dois */
+.busca-abas { position: relative; z-index: 1; padding: 4px 4px 0; margin: -4px -4px -1px; }
+.busca-caixa:focus-within .busca { box-shadow: 0 0 0 3px var(--sol); }
+.busca-caixa:focus-within label:has(:checked)::before { content: ''; position: absolute; inset: -3px -3px 0; border: 3px solid var(--sol); border-block-end: 0; border-radius: calc(var(--raio) + 3px) calc(var(--raio) + 3px) 0 0; pointer-events: none; }
+.busca-caixa .busca:focus-within { outline: 0; }
+.busca-abas label:has(:focus-visible) { outline: 2px solid #125637; outline-offset: -5px; }
 .busca-abas input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
 .busca { display: flex; background: #fff; border-radius: var(--raio); padding: .5rem; box-shadow: 0 16px 40px rgb(0 0 0 / .22); }
 .busca-abas + .busca { border-start-start-radius: 0; }
@@ -818,7 +823,7 @@ a.pessoa, a.membro { color: var(--texto); text-decoration: none; cursor: pointer
   .topo .miolo { padding-block: .75rem; }
   .busca button { padding-inline: 1rem; }
   .busca button span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
-  .busca-abas label { padding-inline: .75rem; font-size: .9375rem; }
+  .busca-abas label { padding-inline: .5625rem; font-size: .9375rem; }
   .atalhos { margin-block-start: -4rem; }
   .atalhos a { flex-direction: column; align-items: start; gap: .625rem; padding: 1rem; }
   .galeria .trilho > * { inline-size: 64vw; }
