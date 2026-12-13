@@ -39,7 +39,11 @@ export const BASE = {
   atas: () => ler('atas'),
   votacoes: async () => (await ler('votacoes')).map(v => ({ ...v, documento: v.documento.replace(' Nº ', ' nº ').replace('Extraordinaria', 'Extraordinária'), autoria: nomeProprio(v.autoria), data: dataDaSessao(v.sessao) })),
 };
-const doBanco = async c => (await banco.listar(c, BASE[c] ?? (async () => []))).filter(l => l.publicado)
+// Banco fora do ar: o site mostra o conteúdo de partida em vez de ficar vazio
+const doBanco = async c => (await banco.listar(c, BASE[c] ?? (async () => [])).catch(async e => {
+  console.error(e);
+  return ((await BASE[c]?.()) ?? []).map((dados, i) => ({ id: `base-${i}`, dados, publicado: true }));
+})).filter(l => l.publicado)
   .map(l => ({ ...l.dados, id: l.id })).sort((a, b) => (b.data ?? '').localeCompare(a.data ?? ''));
 
 export const vereadores = () => ler('vereadores');
@@ -58,7 +62,11 @@ function corpo({ resumo, texto }) {
 export const diario = () => doBanco('diario');
 export const textoDoDiario = () => ler('diario-texto');
 export const regimento = async () => (await ler('regimento')).filter(x => x.art);
-export const agenda = () => doBanco('agenda');
+// Sem nenhum compromisso futuro cadastrado, entram os exemplos (marcados como "Exemplo"). Tirar ao fechar o contrato
+export const agenda = async () => {
+  const as = await doBanco('agenda');
+  return as.some(a => a.data >= hoje()) ? as : [...as, ...(await BASE.agenda()).filter(a => a.exemplo)];
+};
 // Aceita qualquer endereço do YouTube: youtu.be/…, watch?v=…, shorts/…, live/…, embed/…
 export const idYoutube = u => String(u ?? '').match(/^https:\/\/(?:www\.|m\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|live\/|embed\/))([\w-]{11})(?![\w-])/)?.[1] ?? null;
 export const videos = async () => (await doBanco('videos')).map(v => ({ ...v, yt: idYoutube(v.link) })).filter(v => v.yt);

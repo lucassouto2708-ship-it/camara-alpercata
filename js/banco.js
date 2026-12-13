@@ -41,7 +41,7 @@ const demo = {
 // ---------- Supabase, pela API REST
 const lerSessao = () => { try { return JSON.parse(sessionStorage.getItem('sb')); } catch { return null; } };
 async function pedir(caminho, { corpo, token = SUPABASE.chave, ...op } = {}) {
-  const r = await fetch(SUPABASE.url + caminho, { ...op, body: corpo instanceof Blob ? corpo : corpo && JSON.stringify(corpo),
+  const r = await fetch(SUPABASE.url + caminho, { signal: AbortSignal.timeout(corpo instanceof Blob ? 120000 : 10000), ...op, body: corpo instanceof Blob ? corpo : corpo && JSON.stringify(corpo),
     headers: { apikey: SUPABASE.chave, Authorization: `Bearer ${token}`, 'Content-Type': corpo instanceof Blob ? corpo.type : 'application/json', ...op.headers } });
   const j = await r.json().catch(() => null);
   if (!r.ok) throw Object.assign(new Error(r.status === 401 || r.status === 403 ? 'Sem permissão. Entre de novo.' : j?.message ?? `Erro ${r.status}`), { status: r.status });
@@ -51,7 +51,10 @@ const guardarSessao = s => { const v = { token: s.access_token, renovar: s.refre
 async function token() {
   let s = lerSessao();
   if (!s) throw new Error('Sua sessão acabou. Entre de novo.');
-  if (Date.now() > s.ate) s = guardarSessao(await pedir('/auth/v1/token?grant_type=refresh_token', { method: 'POST', corpo: { refresh_token: s.renovar } }));
+  if (Date.now() > s.ate) {
+    try { s = guardarSessao(await pedir('/auth/v1/token?grant_type=refresh_token', { method: 'POST', corpo: { refresh_token: s.renovar } })); }
+    catch { throw new Error('Sua sessão acabou. Entre de novo.'); }
+  }
   return s.token;
 }
 async function tudo(consulta, tk) {
